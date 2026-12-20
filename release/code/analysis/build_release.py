@@ -162,6 +162,8 @@ def main():
 
     # ---- per-row predictions (IDs + labels only; verified text-free) -----
     counts["predictions"] = copy_tree(os.path.join(WR, "predictions"), f"{OUT}/predictions")
+    counts["predictions/main_run"] = copy_tree(
+        os.path.join(PROJ, "output", "full_run_18lang"), f"{OUT}/predictions/main_run")
 
     # ---- derived results -------------------------------------------------
     counts["results"] = copy_tree(os.path.join(WR, "results"), f"{OUT}/results")
@@ -202,11 +204,30 @@ def main():
         for r in pairs:
             fh.write(json.dumps({"root_id": r["root_id"], "gold_label": r["gold_label"],
                                  "languages": sorted(r.get("by_language", {}))}) + "\n")
+    # root metadata without prompts: what every offline analysis actually needs
+    aegis = os.path.join(os.path.dirname(os.path.dirname(PROJ)), "data",
+                         "01_aegis_filtered", "stage06_main_benchmark_roots.jsonl")
+    cats = {}
+    if os.path.exists(aegis):
+        want = {r["root_id"] for r in pairs}
+        with open(aegis, encoding="utf-8") as fh:
+            for line in fh:
+                o = json.loads(line)
+                if o["root_id"] in want:
+                    cats[o["root_id"]] = (o.get("violated_categories") or [],
+                                          o.get("aegis_splits") or [])
+    with open(f"{OUT}/data/manifests/root_meta.jsonl", "w", encoding="utf-8") as fh:
+        for r in pairs:
+            c, sp = cats.get(r["root_id"], ([], []))
+            fh.write(json.dumps({"root_id": r["root_id"],
+                                 "gold_label": r["gold_label"],
+                                 "languages": sorted(r.get("by_language", {})),
+                                 "categories": c, "splits": sp}) + "\n")
     json.dump({"n_roots": len(pairs), "languages": langs,
                "upstream": "AEGIS (filtered release); text not redistributed here",
                "note": "Join these root_ids against the upstream corpus to rebuild prompts."},
               open(f"{OUT}/data/manifests/unsafe_roots_card.json", "w", encoding="utf-8"), indent=2)
-    counts["data/manifests"] = 2
+    counts["data/manifests"] = 3
     return counts, pairs, langs
 
 

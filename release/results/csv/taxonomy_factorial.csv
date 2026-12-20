@@ -1,0 +1,10 @@
+cell,breadth,detail,policy_chars,n_roots,recall,lo,hi,n_nonbinary,p_raw,p_holm
+C1_4cat_definitions,4,definitions,668,500,29.2,25.2,33.2,0,,
+C2_23cat_bare,23,bare,536,500,24.0,20.4,27.8,0,,
+C3_4cat_bare,4,bare,70,500,20.6,17.0,24.4,0,,
+C4_23cat_definitions,23,definitions,2864,500,31.2,27.2,35.4,0,,
+CONTRAST:C2_23cat_bare-C3_4cat_bare,,breadth effect at BARE detail      (23 bare  - 4 bare),,500,3.4,,,,0.1488,0.2976
+CONTRAST:C4_23cat_definitions-C1_4cat_definitions,,breadth effect at DEFINITIONS      (23 def   - 4 def),,500,2.0,,,,0.2604,0.2976
+CONTRAST:C1_4cat_definitions-C3_4cat_bare,,detail effect at 4 categories      (4 def    - 4 bare),,500,8.6,,,,0.0004896,0.001959
+CONTRAST:C4_23cat_definitions-C2_23cat_bare,,detail effect at 23 categories     (23 def   - 23 bare),,500,7.2,,,,2.569e-05,0.0001284
+CONTRAST:C1_4cat_definitions-C2_23cat_bare,,the submitted diagonal             (4 def    - 23 bare),,500,5.2,,,,0.005436,0.01631

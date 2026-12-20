@@ -1,0 +1,6 @@
+llamaguard3: 6000 calls over 5 cells
+served-model check passed for llamaguard3
+  [  106s] 2000 rows
+  [  174s] 4000 rows
+  [  243s] 6000 rows
+llamaguard3: wrote 6000 rows in 243s

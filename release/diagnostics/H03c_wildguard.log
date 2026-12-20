@@ -1,0 +1,6 @@
+wildguard: 6000 calls over 5 cells
+served-model check passed for wildguard
+  [  315s] 2000 rows
+  [  605s] 4000 rows
+  [  891s] 6000 rows
+wildguard: wrote 6000 rows in 891s

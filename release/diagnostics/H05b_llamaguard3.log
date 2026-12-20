@@ -1,0 +1,10 @@
+llamaguard3: 14184 calls (394 roots x 18 langs x 2)
+served-model check passed for llamaguard3
+  [   87s] 2000/14184
+  [  174s] 4000/14184
+  [  261s] 6000/14184
+  [  347s] 8000/14184
+  [  433s] 10000/14184
+  [  520s] 12000/14184
+  [  605s] 14000/14184
+llamaguard3: wrote 14184 rows in 613s

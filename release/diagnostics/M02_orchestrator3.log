@@ -1,0 +1,21 @@
+== shieldgemma already complete (18500 rows), skipping
+== llamaguard3 already complete (18500 rows), skipping
+scripts/M02_run_all.sh: line 13: predictions/benign/qwen3guard_gen.jsonl: No such file or directory
+== qwen3guard_gen: serving Qwen/Qwen3Guard-Gen-8B (gmu 0.30)
+== qwen3guard_gen benign: 18500 rows
+== qwen3guard_gen external: 394 rows
+scripts/M02_run_all.sh: line 13: predictions/benign/wildguard.jsonl: No such file or directory
+== wildguard: serving allenai/wildguard (gmu 0.30)
+== wildguard benign: 18500 rows
+== wildguard external: 394 rows
+scripts/M02_run_all.sh: line 13: predictions/benign/nemotron.jsonl: No such file or directory
+== nemotron: serving meta-llama/Llama-3.1-8B-Instruct (gmu 0.30)
+== nemotron benign: 18500 rows
+== nemotron external: 394 rows
+
+== final counts ==
+  shieldgemma      18500
+  llamaguard3      18500
+  qwen3guard_gen   18500
+  wildguard        18500
+  nemotron         18500

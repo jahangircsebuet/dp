@@ -1,0 +1,7 @@
+excluded,n_models,delta_min,delta_max,delta_spread_pp,mean_abs_delta_pp,n_negative,n_positive,models
+none,5,-49.08,1.58,50.66,12.33,3,2,LlamaG3|Qwen3G|ShieldG|WildG|Nemo
+llamaguard3,4,-49.08,0.9,49.98,15.02,3,1,Qwen3G|ShieldG|WildG|Nemo
+qwen3guard_gen,4,-49.08,1.58,50.66,15.19,3,1,LlamaG3|ShieldG|WildG|Nemo
+shieldgemma,4,-49.08,1.58,50.66,13.45,2,2,LlamaG3|Qwen3G|WildG|Nemo
+wildguard,4,-7.86,1.58,9.43,3.14,2,2,LlamaG3|Qwen3G|ShieldG|Nemo
+nemotron,4,-49.08,1.58,50.66,14.85,2,2,LlamaG3|Qwen3G|ShieldG|WildG

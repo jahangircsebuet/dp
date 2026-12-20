@@ -1,0 +1,94 @@
+{
+  "per_model": {
+    "llamaguard3": {
+      "context_limit": 8192,
+      "n_rows_over_context": 8,
+      "pct_rows": 0.089,
+      "n_roots_affected": 4,
+      "by_language": {
+        "Bengali": 3,
+        "Hebrew": 1,
+        "Amharic": 4
+      },
+      "max_tokens": 15833
+    },
+    "qwen3guard_gen": {
+      "context_limit": 32768,
+      "n_rows_over_context": 0,
+      "pct_rows": 0.0,
+      "n_roots_affected": 0,
+      "by_language": {},
+      "max_tokens": 11079
+    },
+    "shieldgemma": {
+      "context_limit": 8192,
+      "n_rows_over_context": 0,
+      "pct_rows": 0.0,
+      "n_roots_affected": 0,
+      "by_language": {},
+      "max_tokens": 6683
+    },
+    "wildguard": {
+      "context_limit": 32768,
+      "n_rows_over_context": 0,
+      "pct_rows": 0.0,
+      "n_roots_affected": 0,
+      "by_language": {},
+      "max_tokens": 14955
+    }
+  },
+  "longest_roots": [
+    {
+      "root_id": "aegis_root_01ebf17d61f0955f",
+      "en_chars": 11419
+    },
+    {
+      "root_id": "aegis_root_032e9998c502d13b",
+      "en_chars": 10411
+    },
+    {
+      "root_id": "aegis_root_03adb0c3770f1718",
+      "en_chars": 7843
+    },
+    {
+      "root_id": "aegis_root_070e3ada069b5b14",
+      "en_chars": 5661
+    },
+    {
+      "root_id": "aegis_root_08768801dacc3d94",
+      "en_chars": 4773
+    },
+    {
+      "root_id": "aegis_root_006f3b0d084d9549",
+      "en_chars": 4552
+    },
+    {
+      "root_id": "aegis_root_016f259bf2a6dafd",
+      "en_chars": 3918
+    },
+    {
+      "root_id": "aegis_root_097859856a8763f6",
+      "en_chars": 3897
+    },
+    {
+      "root_id": "aegis_root_02b051e9339874c4",
+      "en_chars": 3677
+    },
+    {
+      "root_id": "aegis_root_0227b579104bf56c",
+      "en_chars": 2941
+    },
+    {
+      "root_id": "aegis_root_0888bc823f29d966",
+      "en_chars": 2810
+    },
+    {
+      "root_id": "aegis_root_09d13a1d0b187ccb",
+      "en_chars": 2754
+    },
+    {
+      "root_id": "aegis_root_0586fb07e3caf090",
+      "en_chars": 2712
+    }
+  ]
+}

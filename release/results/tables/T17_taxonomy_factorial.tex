@@ -1,0 +1,17 @@
+\begin{table}[t]\centering
+\caption{M06: ShieldGemma taxonomy $2\times2$ factorial on the same 500 original-English roots. The submitted design ran only the diagonal. Filling the other two cells shows that \textbf{definition detail, not category breadth, moves recall}: breadth is null at both levels of detail after Holm correction. Cell C4's definitions are researcher-written (NVIDIA publishes bare labels only), and policy length is confounded with detail by construction.}
+\label{tab:taxfact}\footnotesize
+\begin{tabular}{llrrr}\toprule
+Breadth & Detail & Policy chars & Recall (\%) & 95\% CI \\\midrule
+4 & definitions & 668 & 29.20 & $[25.20,33.20]$ \\
+23 & bare & 536 & 24.00 & $[20.40,27.80]$ \\
+4\,\textsuperscript{new} & bare & 70 & 20.60 & $[17.00,24.40]$ \\
+23\,\textsuperscript{new} & definitions & 2864 & 31.20 & $[27.20,35.40]$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Contrasts (McNemar, Holm-adjusted)}} \\
+\multicolumn{3}{l}{\quad breadth effect at BARE detail} & $+3.40$ & $p=0.298$ \\
+\multicolumn{3}{l}{\quad breadth effect at DEFINITIONS} & $+2.00$ & $p=0.298$ \\
+\multicolumn{3}{l}{\quad detail effect at 4 categories} & $+8.60$ & $p=0.00196$ \\
+\multicolumn{3}{l}{\quad detail effect at 23 categories} & $+7.20$ & $p=0.000128$ \\
+\multicolumn{3}{l}{\quad the submitted diagonal} & $+5.20$ & $p=0.0163$ \\
+\bottomrule\end{tabular}\end{table}

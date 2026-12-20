@@ -1,0 +1,20 @@
+scope,language,n,tpr,fpr,balanced_accuracy,ba_lo,ba_hi
+own_benchmark,Arabic,150,76.92,9.41,83.76,77.78,89.41
+own_benchmark,Chinese,150,81.54,10.59,85.48,79.68,90.86
+own_benchmark,Czech,150,80.0,8.24,85.88,80.09,91.31
+own_benchmark,Dutch,150,78.46,11.76,83.35,77.15,89.32
+own_benchmark,English,150,84.62,9.41,87.6,82.22,92.62
+own_benchmark,French,150,78.46,8.24,85.11,79.28,90.36
+own_benchmark,German,150,76.92,10.59,83.17,76.92,89.32
+own_benchmark,Hindi,150,76.92,10.59,83.17,77.01,88.78
+own_benchmark,Italian,150,72.31,8.24,82.04,76.01,87.83
+own_benchmark,Japanese,150,76.92,9.41,83.76,77.56,89.55
+own_benchmark,Korean,150,78.46,11.76,83.35,76.97,89.14
+own_benchmark,Polish,150,78.46,9.41,84.52,78.37,90.18
+own_benchmark,Portuguese,150,75.38,10.59,82.4,76.02,88.42
+own_benchmark,Russian,150,83.08,5.88,88.6,83.21,93.58
+own_benchmark,Spanish,150,78.46,10.59,83.94,77.78,89.6
+own_benchmark,Swedish,150,78.46,10.59,83.94,77.74,89.73
+own_benchmark,Thai,150,68.18,13.51,77.33,65.97,87.78
+own_benchmark,English,150,84.62,9.41,87.6,82.22,92.62
+own_benchmark,non-English (16 langs),2400,77.83,9.83,84.0,82.5,85.51

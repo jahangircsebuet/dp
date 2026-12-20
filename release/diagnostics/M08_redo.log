@@ -1,0 +1,5 @@
+waiting for M07 and M05 to finish...
+serving Nemotron (base + LoRA)
+nemotron external rows: 394
+served-model check passed for nemotron
+nemotron: 191 new rows in 65s -> ${PROJECT_ROOT}/wwwreviews/predictions/external/nemotron.jsonl

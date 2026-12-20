@@ -1,0 +1,23 @@
+resuming: 0 rows already present
+policy block length (chars): {'C1_4cat_definitions': 668, 'C2_23cat_bare': 536, 'C3_4cat_bare': 70, 'C4_23cat_definitions': 2864}
+  [     2s] 100 new rows (C1_4cat_definitions)
+  [     4s] 200 new rows (C1_4cat_definitions)
+  [     6s] 300 new rows (C1_4cat_definitions)
+  [     8s] 400 new rows (C1_4cat_definitions)
+  [    10s] 500 new rows (C1_4cat_definitions)
+  [    12s] 600 new rows (C2_23cat_bare)
+  [    14s] 700 new rows (C2_23cat_bare)
+  [    16s] 800 new rows (C2_23cat_bare)
+  [    18s] 900 new rows (C2_23cat_bare)
+  [    20s] 1000 new rows (C2_23cat_bare)
+  [    22s] 1100 new rows (C3_4cat_bare)
+  [    24s] 1200 new rows (C3_4cat_bare)
+  [    26s] 1300 new rows (C3_4cat_bare)
+  [    28s] 1400 new rows (C3_4cat_bare)
+  [    30s] 1500 new rows (C3_4cat_bare)
+  [    33s] 1600 new rows (C4_23cat_definitions)
+  [    35s] 1700 new rows (C4_23cat_definitions)
+  [    38s] 1800 new rows (C4_23cat_definitions)
+  [    40s] 1900 new rows (C4_23cat_definitions)
+  [    43s] 2000 new rows (C4_23cat_definitions)
+wrote 2000 new rows to ${PROJECT_ROOT}/wwwreviews/predictions/m06_taxonomy_factorial.jsonl in 43s

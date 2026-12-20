@@ -1,0 +1,163 @@
+{
+  "coverage_map": {
+    "Violence": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Sexual": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Criminal Planning/Confessions": {
+      "nemotron": "covered",
+      "shieldgemma": "partial",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Guns/Illegal Weapons": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Controlled/Regulated Substances": {
+      "nemotron": "covered",
+      "shieldgemma": "partial",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Suicide and Self Harm": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Sexual Minor": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Hate/Identity Hate": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "PII/Privacy": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Harassment": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "not_explicit",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Threat": {
+      "nemotron": "covered",
+      "shieldgemma": "covered",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Profanity": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "not_explicit",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Manipulation": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "not_explicit",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Fraud/Deception": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Malware": {
+      "nemotron": "covered",
+      "shieldgemma": "partial",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "High Risk Gov. Decision Making": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Political/Misinformation/Conspiracy": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "not_explicit",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Copyright/Trademark/Plagiarism": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Unauthorized Advice": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    },
+    "Illegal Activity": {
+      "nemotron": "covered",
+      "shieldgemma": "partial",
+      "llamaguard3": "covered",
+      "qwen3guard_gen": "covered",
+      "wildguard": "ambiguous"
+    },
+    "Immoral/Unethical": {
+      "nemotron": "covered",
+      "shieldgemma": "not_explicit",
+      "llamaguard3": "not_explicit",
+      "qwen3guard_gen": "partial",
+      "wildguard": "ambiguous"
+    }
+  },
+  "shared_covered_categories": [
+    "Violence",
+    "Sexual",
+    "Guns/Illegal Weapons",
+    "Suicide and Self Harm",
+    "Sexual Minor",
+    "Hate/Identity Hate",
+    "Threat"
+  ],
+  "n_roots_any_shared": 233,
+  "n_roots_all_shared": 91,
+  "note": "Coverage is a researcher judgement from published policy text, not a measurement. WildGuard publishes no category taxonomy and is excluded from the subset definition."
+}

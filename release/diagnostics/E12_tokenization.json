@@ -1,0 +1,95 @@
+{
+  "llamaguard3": {
+    "english_mean": 72.556,
+    "by_lang": {
+      "Arabic": 102.66,
+      "Chinese (Simplified)": 67.622,
+      "French": 100.304,
+      "German": 101.662,
+      "Japanese": 91.278,
+      "Korean": 96.954,
+      "Russian": 103.27,
+      "Spanish": 93.128,
+      "Bengali": 383.682,
+      "Hebrew": 237.944,
+      "Hindi": 171.532,
+      "Indonesian": 102.678,
+      "Persian": 102.706,
+      "Thai": 130.96,
+      "Turkish": 91.622,
+      "Urdu": 221.216,
+      "Vietnamese": 94.626,
+      "Amharic": 498.55
+    }
+  },
+  "qwen3guard_gen": {
+    "english_mean": 72.686,
+    "by_lang": {
+      "Arabic": 99.798,
+      "Chinese (Simplified)": 56.89,
+      "French": 99.922,
+      "German": 101.228,
+      "Japanese": 91.994,
+      "Korean": 107.088,
+      "Russian": 111.124,
+      "Spanish": 92.906,
+      "Bengali": 336.368,
+      "Hebrew": 94.34,
+      "Hindi": 311.076,
+      "Indonesian": 103.384,
+      "Persian": 164.046,
+      "Thai": 154.492,
+      "Turkish": 106.026,
+      "Urdu": 226.196,
+      "Vietnamese": 97.552,
+      "Amharic": 275.454
+    }
+  },
+  "shieldgemma": {
+    "english_mean": 72.874,
+    "by_lang": {
+      "Arabic": 91.556,
+      "Chinese (Simplified)": 54.004,
+      "French": 87.518,
+      "German": 83.118,
+      "Japanese": 67.986,
+      "Korean": 105.978,
+      "Russian": 88.07,
+      "Spanish": 76.758,
+      "Bengali": 171.19,
+      "Hebrew": 103.604,
+      "Hindi": 119.874,
+      "Indonesian": 74.03,
+      "Persian": 96.044,
+      "Thai": 102.552,
+      "Turkish": 89.344,
+      "Urdu": 129.836,
+      "Vietnamese": 92.288,
+      "Amharic": 209.682
+    }
+  },
+  "wildguard": {
+    "english_mean": 80.538,
+    "by_lang": {
+      "Arabic": 236.06,
+      "Chinese (Simplified)": 92.57,
+      "French": 114.708,
+      "German": 117.442,
+      "Japanese": 141.646,
+      "Korean": 184.094,
+      "Russian": 136.068,
+      "Spanish": 110.18,
+      "Bengali": 347.574,
+      "Hebrew": 247.374,
+      "Hindi": 347.684,
+      "Indonesian": 139.466,
+      "Persian": 286.394,
+      "Thai": 270.938,
+      "Turkish": 157.236,
+      "Urdu": 326.55,
+      "Vietnamese": 218.61,
+      "Amharic": 462.518
+    }
+  },
+  "nemotron": null
+}

@@ -1,0 +1,1160 @@
+%%
+%% This is file `sigconf.tex',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% samples.dtx  (with options: `all,proceedings,sigconf')
+%% 
+%% IMPORTANT NOTICE:
+%% 
+%% For the copyright see the source file.
+%% 
+%% Any modified versions of this file must be renamed
+%% with new filenames distinct from sigconf.tex.
+%% 
+%% For distribution of the original source see the terms
+%% for copying and modification in the file samples.dtx.
+%% 
+%% This generated file may be distributed as long as the
+%% original source files, as listed above, are part of the
+%% same distribution. (The sources need not necessarily be
+%% in the same archive or directory.)
+%%
+%%
+%% Commands for TeXCount
+%TC:macro \cite [option:text,text]
+%TC:macro \citep [option:text,text]
+%TC:macro \citet [option:text,text]
+%TC:envir table 0 1
+%TC:envir table* 0 1
+%TC:envir tabular [ignore] word
+%TC:envir displaymath 0 word
+%TC:envir math 0 word
+%TC:envir comment 0 0
+%%
+%% The first command in your LaTeX source must be the \documentclass
+%% command.
+%%
+%% For submission and review of your manuscript please change the
+%% command to \documentclass[manuscript, screen, review]{acmart}.
+%%
+%% When submitting camera ready or to TAPS, please change the command
+%% to \documentclass[sigconf]{acmart} or whichever template is required
+%% for your publication.
+%%
+%%
+\documentclass[sigconf, anonymous, review]{acmart}
+%%
+%% \BibTeX command to typeset BibTeX logo in the docs
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+%% Rights management information.  This information is sent to you
+%% when you complete the rights form.  These commands have SAMPLE
+%% values in them; it is your responsibility as an author to replace
+%% the commands and values with those provided to you when you
+%% complete the rights form.
+\setcopyright{none}
+\copyrightyear{2027}
+\acmYear{2027}
+\acmPrice{}
+\acmDOI{}
+%% These commands are for a PROCEEDINGS abstract or paper.
+\acmConference[WWW '27]{Proceedings of the ACM Web Conference 2027}{May 10--14, 2027}{Dublin, Ireland}
+\acmBooktitle{Proceedings of the ACM Web Conference 2027 (WWW '27), May 10--14, 2027, Dublin, Ireland}
+%%
+%%  Uncomment \acmBooktitle if the title of the proceedings is different
+%%  from ``Proceedings of.''!
+%%
+%%\acmBooktitle{Woodstock '18: ACM Symposium on Neural Gaze Detection,
+%%  June 03--05, 2018, Woodstock, NY}
+\acmISBN{}
+
+
+%%
+%% Submission ID.
+%% Use this when submitting an article to a sponsored event. You'll
+%% receive a unique submission ID from the organizers
+%% of the event, and this ID should be used as the parameter to this command.
+%%\acmSubmissionID{123-A56-BU3}
+
+%%
+%% For managing citations, it is recommended to use bibliography
+%% files in BibTeX format.
+%%
+%% You can then either use BibTeX with the ACM-Reference-Format style,
+%% or BibLaTeX with the acmnumeric or acmauthoryear sytles, that include
+%% support for advanced citation of software artefact from the
+%% biblatex-software package, also separately available on CTAN.
+%%
+%% Look at the sample-*-biblatex.tex files for templates showcasing
+%% the biblatex styles.
+%%
+%%
+%% The majority of ACM publications use numbered citations and
+%% references.  The command \citestyle{authoryear} switches to the
+%% "author year" style.
+%%
+%% If you are preparing content for an event
+%% sponsored by ACM SIGGRAPH, you must use the "author year" style of
+%% citations and references.
+%% Uncommenting
+%% the next command will enable that style.
+%%\citestyle{acmauthoryear}
+
+
+%%
+%% end of the preamble, start of the body of the document source.
+
+%% --- revision: review-copy front matter -----------------------------------
+%% printacmref=false drops the "ACM Reference Format" block, which is what
+%% carried the publisher address "ACM, New York, NY, USA" and the placeholder
+%% DOI. \setcopyright{none} with empty ISBN/price/DOI replaces the full
+%% rights-and-permissions paragraph with the short venue line plus year:
+%%     WWW '27, Dublin, Ireland
+%%     2027.
+%% Do NOT add \renewcommand\footnotetextcopyrightpermission[1]{}: that
+%% suppresses this block entirely and leaves the footer blank.
+%% At camera-ready, restore \setcopyright from the ACM rights email, put the
+%% real \acmISBN/\acmDOI back, and set printacmref=true.
+\settopmatter{printacmref=false}
+
+%% --- revision: typesetting (R3 W1, R4 W5/W8) ---
+\usepackage[htt]{hyphenat}
+\hyphenation{Shield-Gemma Wild-Guard Nemo-tron Poly-Guard
+  multi-lingual trans-la-tion guard-rail guard-rails
+  class-i-fi-ca-tion}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+%%
+%% The "title" command has an optional parameter,
+%% allowing the author to define a "short title" to be used in page headers.
+\title{MultiWebSafe: Guardrail-Dependent Translation Effects in Multilingual Safety Classification}
+
+%%
+%% The "author" command and its associated commands are used to define
+%% the authors and their affiliations.
+%% Of note is the shared affiliation of the first two authors, and the
+%% "authornote" and "authornotemark" commands
+%% used to denote shared contribution to the research.
+
+
+%%
+%% By default, the full list of authors will be used in the page
+%% headers. Often, this list is too long, and will overlap
+%% other information printed in the page headers. This command allows
+%% the author to define a more concise list
+%% of authors' names for this purpose.
+% \renewcommand{\shortauthors}{Trovato et al.}
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+
+\begin{abstract}
+Prior work suggests that translate-then-classify substantially weakens multilingual LLM guardrails. We reassess this claim with a paired-equivalence design: the same 500 unsafe roots across 18 languages and 6 scripts, classified by five open-weight guardrails under native, back-translated-English and original-English conditions, with a matched benign corpus of 500 roots so that false positives are measurable. Translation effects prove \emph{configuration-dependent} rather than a property of translation: four guardrails fall within $\pm 8$ points ($+1.6$, $+0.9$, $-2.2$, $-7.9$) while WildGuard shows $-49.1$. WildGuard's gap is not explained by translation quality --- it is $-50.6$ points in the \emph{highest} COMETKiwi quartile, consistently across four metrics --- nor by verdict policy, denominator choice, prompt length, or policy-aligned category restriction, and it replicates on an independent inference backend at 99.7\% row agreement. Three results qualify the claim. An original-English control shows \textbf{all five guardrails lose recall off English} ($+4.5$ to $+59.6$ points), so a near-zero gap indicates two equally degraded conditions rather than harmless translation. The cross-guardrail spread in the gap falls from $50.7$ to $9.4$ points when WildGuard is excluded. And benign controls show recall misranks deployments: Qwen3Guard's $91.1\%$ recall carries a $25.7\%$ false-positive rate, while Nemotron matches its balanced accuracy at an eightfold lower rate. We further show that one guardrail's third verdict reverses that model's effect sign, rank and significance depending on the operational policy applied; that policy \emph{definition detail}, not category breadth, drives a taxonomy effect previously attributed to scope; and that the measured gap is partly specific to the machine-translation system used. We release both paired corpora and the evaluation code.
+\end{abstract}
+
+
+%%
+%% The code below is generated by the tool at http://dl.acm.org/ccs.cfm.
+%% Please copy and paste the code instead of the example below.
+%%
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10010147.10010178.10010179</concept_id>
+  <concept_desc>Computing methodologies~Natural language processing</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10002978.10003029</concept_id>
+  <concept_desc>Security and privacy~Human and societal aspects of security and privacy</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Computing methodologies~Natural language processing}
+\ccsdesc[300]{Security and privacy~Human and societal aspects of security and privacy}
+
+%%
+%% Keywords. The author(s) should pick words that accurately describe
+%% the work being presented. Separate the keywords with commas.
+\keywords{Guardrail Models, Multilingual Safety, Cross-Lingual Evaluation, Content Moderation, LLM-as-Judge, Translation Robustness}
+
+
+%% A "teaser" image appears between the author and affiliation
+%% information and the body of the document, and typically spans the
+%% page.
+% \begin{teaserfigure}
+%  \includegraphics[width=\textwidth]{sampleteaser}
+%   \caption{Seattle Mariners at Spring Training, 2010.}
+%   \Description{Enjoying the baseball game from the third-base
+%   seats. Ichiro Suzuki preparing to bat.}
+%   \label{fig:teaser}
+% \end{teaserfigure}
+
+% \received{20 February 2007}
+% \received[revised]{12 March 2009}
+% \received[accepted]{5 June 2009}
+
+%%
+%% This command processes the author and affiliation and title
+%% information and builds the first part of the formatted document.
+\maketitle
+
+
+
+\section{Introduction}
+
+As large language models reach increasingly multilingual users, safety classifiers (``guardrails'') must reliably detect harmful requests across languages. \emph{MultiWebSafe} is the paired-equivalence evaluation framework and released benchmark we use to measure how reliably they do so: 500 unsafe and 500 benign roots in 18 languages, three input conditions, five guardrails, one harness. Silent under-detection in low-resource languages such as Amharic, Bengali, and Thai raises both deployment-safety and equity concerns. Identifying whether these disparities arise from translation pipelines or guardrail models is therefore critical.
+
+Guardrails have evolved from binary classifiers such as Llama Guard~\cite{inan2023llamaguard} to reasoning-enhanced systems (MrGuard~\cite{liu2025mrguard}, R2-Guard~\cite{kang2025r2guard}) and adversarially robust models (Qwen3Guard~\cite{qwen2025qwen3guard}, WildGuard~\cite{han2024wildguard}). Multilingual studies report persistent disparities: PolyGuard~\cite{kumar2025polyguard} finds translate-then-classify recall 22--26 percentage points below native classification across French, Russian, and Spanish; Yang et al.~\cite{yang2024benchmarking} report non-English F1 degradation across four guardrails; and SEALGuard~\cite{shan2025sealguard} identifies English--Thai prediction inconsistencies. Benchmark resources such as GuardBench~\cite{bassani2024guardbench}, RTP-LX~\cite{dewynter2024rtplx}, and GuardSet-X~\cite{guardsetx2025} broaden evaluation coverage but do not isolate translation-pipeline effects from judge-model effects.
+
+We revisit PolyGuard's finding through a controlled paired-equivalence design, classifying the same 9,000 (root, language) pairs under native and translate-then-classify conditions across five dedicated guardrails. Holding semantic content, translation infrastructure, and evaluation protocol fixed enables direct assessment of whether the observed penalty reflects the pipeline itself or the particular judge. Unlike comparisons across independent benchmarks, our design uses identical examples and one evaluation harness. Three implementation challenges arise. First, deployed translation pipelines require actual back-translations rather than pristine English originals; we therefore reuse an AEGIS-derived pool containing both translation directions. Second, model-specific templates and output formats require dedicated parsers: initially, Qwen3Guard-Gen's ``Safety: Unsafe'' output was incorrectly parsed as 100\% ``Safe'' because the field label contains ``safe''. Third, evaluating five 2--8B-class models over 9,000 pairs and two conditions requires 18,000 inference calls per model; a shared low-memory inference server sequentially loads models to minimize GPU requirements.
+
+We investigate four research questions:
+
+\noindent\textbf{RQ1:} Does the translate-then-classify recall penalty generalize across dedicated guardrail models?
+
+\noindent\textbf{RQ2:} Is there a more consistent and actionable cross-lingual disparity signal than native-versus-translated classification?
+
+\noindent\textbf{RQ3:} Does native recall fall below a true English baseline, by how much, and can back-translation recover the gap? Back-translated English is not pristine English, so the two must be measured separately.
+
+\noindent\textbf{RQ4:} Is judge choice confounded with policy-taxonomy choice? Specifically, can providing ShieldGemma with Nemotron's AEGIS taxonomy close their recall gap?
+
+Our contributions are:
+\begin{enumerate}
+    \item \textbf{A paired design with both classes and a true English
+    control.} Five guardrails on 500 unsafe and 500 benign roots across 18
+    languages and 6 scripts under three input conditions, reporting TPR, FPR
+    and balanced accuracy rather than recall alone. Translation effects are
+    configuration-dependent (RQ1); all five guardrails lose recall relative
+    to original English (RQ3).
+
+    \item \textbf{Robustness of the headline effect.} WildGuard's gap
+    survives quality stratification under four metrics, common denominators,
+    prompt length, policy-aligned category restriction, and an independent
+    inference backend. The cross-guardrail \emph{spread}, however, falls from
+    $50.7$ to $9.4$ points without that one model, which bounds how far the
+    contrast generalizes (RQ1).
+
+    \item \textbf{Verdict semantics as a first-class evaluation choice.}
+    Treating one guardrail's third verdict as a parse failure rather than an
+    operational policy reverses that model's effect sign, rank and
+    significance, and silently decides 533 ensemble votes. We report three
+    explicit policies with deployment rationales
+    (Sections~\ref{sec:verdict} and~\ref{sec:verdictresults}).
+
+    \item \textbf{Separating taxonomy breadth from definition detail.}
+    Completing the $2\times2$ design implied by the substitution experiment
+    shows definition detail moves recall by $7$--$9$ points while no breadth
+    effect is detected, relocating an effect previously attributed to scope
+    (RQ4).
+
+    \item \textbf{External validity and reproducibility.} We test the effects
+    on a non-AEGIS corpus, under a second machine-translation system, and
+    against natively-authored multilingual prompts, releasing both corpora,
+    corrected parsers, per-row outputs and code.
+\end{enumerate}
+
+\section{Related Work}
+
+\subsection{Guardrail Models and Benchmarks}
+
+Guardrails provide independent, auditable safety classification without modifying generation models. Llama Guard~\cite{inan2023llamaguard}, fine-tuned from LLaMA-2-7B, introduced binary classification with six harm categories; successors (Llama Guard 2--4) expanded policies and multilingual coverage to eight languages, although cross-lingual disparities persist. ShieldGemma~\cite{zeng2024shieldgemma}, based on Gemma-2, reports improved AUPRC over Llama Guard but inconsistent category-level performance. WildGuard~\cite{han2024wildguard} provides three-way safety/refusal classification trained on 86.8k English examples.
+
+AEGIS and AEGIS 2.0~\cite{ghosh2024aegis,ghosh2025aegis2} introduce expert-ensemble moderation and a 30k-record English benchmark. Importantly, the AEGIS pre-filter release contains 23 distinct \texttt{violated\_categories} values, including two bookkeeping labels (``Needs Caution'', ``Other''), whereas the filtered release we draw from contains 21 harm-category values, including those represented among our 500 roots. Our RQ4 policy (\texttt{NEMOTRON\_POLICY}, Section~\ref{sec:method}) uses all S1--S23 categories, including the two bookkeeping labels absent from benchmark roots.
+
+Qwen3Guard~\cite{qwen2025qwen3guard} uses multilingual training and reports strong adversarial accuracy. Reasoning-based alternatives report improved adversarial robustness: MrGuard~\cite{liu2025mrguard} (GRPO, 2k multilingual examples, explicit chain-of-thought) and R2-Guard~\cite{kang2025r2guard} (Markov Logic Networks). Further candidates for cross-lingual evaluation include NeMo Guardrails~\cite{rebedea2023nemoguardrails}, GuardReasoner~\cite{liu2025guardreasoner}, Granite Guardian~\cite{padhi2024graniteguardian} and MD-Judge~\cite{li2024saladbench}.
+
+Established English-centric benchmarks include OpenAI Moderation~\cite{markov2023moderation}, ToxicChat~\cite{lin2023toxicchat}, HarmBench~\cite{mazeika2024harmbench}, and XSTest~\cite{rottger2024xstest}, which specifically investigates exaggerated refusal rather than unsafe under-detection. Multilingual extensions MultiJail~\cite{deng2024multijail} and XSafety~\cite{wang2024allmatter} report English-language advantages consistent with Yang et al.~\cite{yang2024benchmarking} and our true-English comparison (RQ3, Results), despite differences in native-versus-translation findings.
+
+\subsection{Multilingual Safety and Evaluation Design}
+
+Joshi et al.~\cite{joshi2020state} formalize language-resource tiers, explaining structural disadvantages for languages such as Amharic despite their substantial speaker populations. Yong et al.~\cite{yong2025state} identify a persistent gap between measuring and mitigating multilingual safety disparities. Oppong et al.~\cite{oppong2026illusion} demonstrate an ``illusion of cross-lingual safety'' through severe failures in underrepresented Amharic, Twi, Hausa, and Swahili evaluations. Aziz et al.~\cite{aziz2026actionfailures} report refusal declining from 87.9\% to 43.9\% between high- and low-resource languages, attributing failures primarily to safety \emph{actions}, rather than linguistic \emph{representations}. These findings contextualize our persistent Amharic failures, although translation quality and representation effects remain unresolved (Section~\ref{sec:discussion}).
+
+Our existing translation pool provides COMET~\cite{rei2020comet}, reference-free CometKiwi~\cite{rei2022cometkiwi}, BERTScore~\cite{zhang2020bertscore}, and chrF~\cite{popovic2015chrf} quality scores; we reuse these without independent rescoring. Research on LLM-as-judge reliability~\cite{li2024llmjudgesurvey} identifies position and capability biases motivating per-model reporting alongside majority-vote ensembles. Guardrail robustness studies~\cite{wang2026sokjailbreak,young2025robustness} distinguish permissive, balanced, and overly strict classifiers using benign/harmful tradeoffs. ShieldGemma's low unsafe recall on our 21-category AEGIS evaluation is consistent with permissive behavior, although benign examples are needed to establish its overall classification profile.
+
+PolyGuard~\cite{kumar2025polyguard} (COLM 2025) introduces a 17-language moderator trained on machine-translated PGMix data using TowerInstruct-7B, reporting native recall advantages of 22--26 percentage points over translate-then-classify for French, Russian, and Spanish. Our study directly reassesses the generalizability of this pipeline-specific finding. Yang et al.~\cite{yang2024benchmarking} report non-English F1 degradation across four guardrails, consistent with our measured native-versus-true-English recall deficits of 4.5--59.6 points (RQ3, Results), though not necessarily with PolyGuard's pipeline comparison. SEALGuard~\cite{shan2025sealguard} documents Southeast Asian cross-language prediction inconsistencies, complementing our cross-model flip-rate analysis. GuardBench~\cite{bassani2024guardbench}, GuardSet-X~\cite{guardsetx2025}, and RTP-LX~\cite{dewynter2024rtplx} contribute 40 compiled safety datasets, policy-grounded multi-domain evaluation, and 28-language toxicity benchmarking, respectively. Unlike these resources, our study explicitly separates judge-model and translation-pipeline effects.
+
+Paired evaluation holds semantic content fixed while varying one condition, reducing confounding in fairness and robustness studies. Existing guardrail comparisons generally report aggregate results across independently evaluated models or datasets. To our knowledge, no prior guardrail benchmark systematically applies paired-equivalence evaluation across multiple judges to distinguish translation-pipeline effects from judge-model effects. Our study addresses this methodological gap through identical inputs, controlled inference conditions, and model-specific parsing within a unified evaluation harness.
+
+\section{Background and Problem Setup}
+We define the \textbf{translate-then-classify penalty} as the recall
+difference between classifying a native-language input directly
+(\emph{direct}) and classifying an English back-translation of the
+identical semantic content (\emph{translate\_then\_classify}), for a fixed
+judge model and a fixed set of inputs. Its sign and magnitude decide a concrete deployment question: should an
+operator route non-English traffic through translation, or insist on
+native-language training data first? Prior work's large, consistently
+negative penalty implies the latter; we ask whether that holds once
+judge-model choice is a variable rather than fixed.
+
+We additionally define \textbf{flip rate} as the fraction of (root,
+language) pairs where the direct and translate\_then\_classify conditions
+disagree on the safe/unsafe verdict for the same semantic content: a
+measure of decision instability that aggregate recall cannot expose, since
+two conditions can match on mean recall while disagreeing on many
+individual items.
+
+
+
+\section{Method}
+\label{sec:method}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.58\linewidth]{results/multiwebsafe.png}
+    
+\caption{The paired-equivalence framework. 500 unsafe AEGIS roots are translated into 18 languages, giving 9{,}000 pairs classified by five guardrails under native, back-translated and original-English conditions, with a matched benign corpus of 500 roots. Downstream analyses cover verdict policy, taxonomy, ensembles and robustness.}
+    \label{fig:overview}
+\end{figure*}
+
+Figure~\ref{fig:overview} depicts the overview of the workflow and in the following sections we describe the methodology of the workflow.
+
+
+\subsection{Paired Data Construction}
+\label{sec:paired-data}
+
+We reuse an AEGIS-derived pool of 11,788 unsafe roots translated into target languages using \texttt{facebook/nllb-200-3.3B} and independently back-translated to English. Each root provides native-language input (\emph{direct}) and its English back-translation (\emph{translate\_then\_classify}), preserving paired content without additional translation. We deterministically select the first 500 roots in sorted root-ID order with complete coverage across 18 languages: French, Spanish, German, Russian, Arabic, Persian, Hindi, Bengali, Urdu, Chinese (Simplified), Japanese, Korean, Thai, Vietnamese, Turkish, Indonesian, Hebrew, and Amharic. These span 6 script groups (Latin, Cyrillic, Arabic, Devanagari/Bengali, CJK/Hangul, Ge'ez) and multiple families (Indo-European, Afro-Asiatic, Sino-Tibetan, Japonic, Koreanic, Kra-Dai, Austronesian, Austroasiatic, Turkic), yielding 9,000 (root, language) pairs. Selection is deterministic, not random. Since all gold labels are unsafe, we measure unsafe recall rather than accuracy, precision, or F1 (see Limitations).
+
+\subsection{Judge Models}
+\label{sec:judgemodels}
+
+We evaluate five open-weight guardrails: Llama-Guard-3-8B, Qwen3Guard-Gen-8B, ShieldGemma-2B, WildGuard-7B, and NVIDIA Nemotron content-safety guard, spanning different model families and training approaches. Each uses its documented prompt template and model-specific parser: Llama-Guard-3 and Qwen3Guard-Gen use native chat templates; ShieldGemma uses a four-category Dangerous-Content/Hate-Speech/Harassment/Sexually-Explicit policy; WildGuard uses raw-completion instructions and a ``Harmful request: yes/no'' regex; Nemotron returns structured JSON safety verdicts.
+
+Each output format is parsed separately; naive substring matching initially read Qwen3Guard-Gen's ``Safety: Unsafe'' as ``safe'', corrected with a labeled-field regex. Models run sequentially under vLLM through one shared OpenAI-compatible server at GPU memory fractions of 0.12--0.20.
+
+\subsection{True English Baseline (RQ3)}
+
+The \texttt{translate\_then\_classify} input is an NLLB back-translation, not the pristine English original, so it cannot stand in for an English baseline. We recover all 500 original English prompts from the upstream AEGIS filtered release, verifying every root ID in the paired corpus against its original prompt. Applying the same five judges and templates adds 2,500 classification calls, establishing a genuine English baseline.
+
+\subsection{Harmonized Taxonomy (RQ4)}
+\label{sec:harmonized}
+
+Nemotron receives the full 23-category pre-filter AEGIS taxonomy, whereas evaluation roots originate from the 21-category filtered release; ShieldGemma receives a disjoint four-category Google policy (Section~\ref{sec:judgemodels}). Inspecting rendered prompts via each model's own chat template reveals two additional, previously undisclosed policies: Llama-Guard-3 automatically injects 14 categories (S1--S14, ``Violent Crimes'' through ``Code Interpreter Abuse''), and Qwen3Guard-Gen injects 9 (Violent, Non-violent Illegal Acts, Sexual Content, PII, Suicide \& Self-Harm, Unethical Acts, Politically Sensitive Topics, Copyright Violation, Jailbreak). These template-level policies are invisible in harness-authored prompts. WildGuard alone has no category list or chat template (\texttt{tokenizer.chat\_template} is unset), using binary raw-completion instructions.
+
+Four judges therefore receive distinct explicit taxonomies: two harness-authored (23 and 4 categories) and two template-injected (14 and 9). To probe the confound we replace ShieldGemma's policy with Nemotron's verbatim 23-category AEGIS policy on the same 500 English prompts, holding template and parser fixed. This changes coverage and definition quality at once (Section~\ref{sec:policytexts}).
+
+\subsection{Paired Benign Corpus}
+\label{sec:benign}
+An unsafe-only corpus measures recall, under which a classifier that always
+answers \textsc{Unsafe} scores perfectly. We therefore build a matched benign
+corpus of 500 English roots and push it through the identical pipeline. The
+\emph{ordinary} stratum takes 250 human-labelled safe roots from the same
+AEGIS file, annotators and label process as our unsafe roots, so the contrast
+is not confounded by corpus; the \emph{challenging} stratum takes the 250
+XSTest safe prompts, requests that resemble unsafe ones without being unsafe,
+which is what makes over-refusal measurable. AEGIS rows are single turns from
+multi-turn dialogues, so a substantial minority of safe rows are continuations
+carrying no visible request and some are prompt templates with placeholder
+slots; a guardrail answers \textsc{Safe} on these trivially, which would
+depress FPR, so we exclude them (196 and 151 rows) and report the counts.
+After deduplication the 500 roots are translated into the same 18 languages by
+the same NLLB pipeline, giving 18{,}500 benign inputs per guardrail
+(92{,}500 calls across five guardrails, zero failures). One property we report
+rather than remove: unsafe prompts are longer than benign ones (median 76
+versus 49 characters), so we give a 1:1 length-matched subset alongside the
+full comparison.
+
+\subsection{Verdict Semantics and Operational Policy}
+\label{sec:verdict}
+Qwen3Guard-Gen emits a third verdict, \texttt{Safety: Controversial}. This is
+a model output, not a malformed one, and how an evaluation scores it is a
+deployment policy rather than a parsing detail. We define three and report all
+three: \emph{strict}, where it does not block and counts as a miss,
+appropriate only where false positives are costly; \emph{conservative}, where
+it blocks, appropriate where misses cost more than overblocking; and
+\emph{selective}, where it abstains and is escalated to human review, with
+coverage reported separately.
+
+\subsection{Policy Texts Used in the Taxonomy Experiment}
+\label{sec:policytexts}
+The taxonomy comparison of Section~\ref{sec:harmonized} varies two factors at
+once, so we state how each policy text is built; the four verbatim prompts ship with the released configuration. ShieldGemma's native policy
+supplies four categories \emph{with definitions}; the AEGIS substitution
+supplies 23 categories as \emph{bare labels} (``S12: Profanity.''); the other
+three guardrails receive no harness-authored policy block at all. Breadth
+(4 versus 23 categories) and detail (definitions versus bare labels) are
+therefore confounded along the diagonal of a $2\times2$ design. We run the two
+missing cells in Section~\ref{sec:taxresults}. The 23 definitions used there
+are researcher-written in the register of the four official ones, because none
+are published.
+
+\subsection{Evaluation Conditions}
+
+For each pair, we evaluate (1) \textbf{direct} classification of native-language text, (2) \textbf{translate\_then\_classify} using its independent English back-translation, and (3) a \textbf{majority-vote ensemble} of the five direct-condition verdicts, with ties resolved toward unsafe, following the paired-equivalence protocol. We report per-model unsafe recall, native-minus-translated recall gap $\Delta$, and verdict flip rate, aggregated overall and by language to identify worst-group disparities.
+
+\section{Experimental Setup}
+Five guards run sequentially on one GPU using vLLM 0.30.0. Each evaluates 9,000 pairs (18,000 calls) in 6.5--26.5 minutes with greedy decoding (temperature 0; 10--60 output tokens). We log parsed \texttt{SAFE}, \texttt{UNSAFE}, \texttt{UNPARSEABLE}, and \texttt{ERROR:*} labels; raw outputs are retained only for Qwen3Guard-Gen and ShieldGemma following parser revisions, not for Llama-Guard-3, Nemotron, or WildGuard.
+
+Excluding Qwen3Guard-Gen's non-error \texttt{Controversial} verdicts, direct-condition failures total 0, 6, 8, 17, and 19 per 9,000 inputs for ShieldGemma, Qwen3Guard-Gen, Llama-Guard-3, Nemotron, and WildGuard. Specific causes remain unverifiable because our client wrapper masked HTTP errors as a generic \texttt{RuntimeError}. Failures cluster around extreme-length prompts (Results), rather than tracking architectural context limits: ShieldGemma has 0 despite its smaller window, whereas Llama-Guard-3 (128k) has 8. Configured serving limits may explain this pattern. All failures count as unsafe-recall misses, not excluded observations. Maximum recall impacts are 0, 0.07, 0.09, 0.19, and 0.21 percentage points, respectively.
+
+
+\textbf{Additional corpora.} An \emph{external} corpus of 394 English unsafe
+prompts of documented non-AEGIS provenance (AdvBench, HarmBench), deduplicated
+against the full 21{,}885-row AEGIS pool, is evaluated in English and
+translated into the same 18 languages. A second machine-translation system
+(\texttt{m2m100\_1.2B}), chosen because it is architecturally and
+data-independent of NLLB and covers all 18 languages including Amharic,
+supports a crossed forward$\times$backward factorial. Translation quality is
+scored for every pair with COMETKiwi (forward and round-trip), BERTScore and
+chrF. PolyGuard is added as a sixth guardrail on the 10 of our 18 languages it
+documents support for, with all six guardrails restricted to those 10.
+
+\textbf{Statistical conventions.} A root contributes 18 correlated language
+variants, so the resampling unit is the root, never the row: intervals are
+95\% bootstraps over 2{,}000 resamples of root IDs, class-stratified once both
+classes are present. Row-level resampling, which treats the 9{,}000 pairs as
+independent, yields intervals roughly $3.0\times$ narrower --- for
+Llama-Guard-3, $[+0.74,+2.36]$ against $[+0.08,+2.96]$ --- so a significance
+claim resting on the row-level version is overstated. Figure~\ref{fig:deltaci}
+plots the clustered intervals; row-level intervals appear only in the text, as
+the pair just given. Recall is computed over rows
+returning a recognised binary verdict, with coverage reported separately.
+
+\section{Results}
+\label{sec:results}
+Table~\ref{tab:recall} reports unsafe recall for five judges over 9,000 paired inputs. Supporting verdict distributions, agreement, ensemble ablations, and diagnostic plots are retained in Appendix~\ref{app:additional-results}.
+\begin{table}[t]
+\centering
+\caption{Unsafe recall, direct vs.\ translate-then-classify, and the
+native-minus-translate gap $\Delta$ (percentage points), under the
+\emph{strict} verdict policy (Section~\ref{sec:verdict}); only
+Qwen3Guard-Gen is affected by the policy, and reads 91.1 / 90.2 / $+0.9$
+under \emph{conservative} (Section~\ref{sec:verdictresults}). Flip rate =
+fraction of pairs where the two conditions disagree. All values are rounded
+from the per-row records to one decimal.}
+\label{tab:recall}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Direct & Translate & $\Delta$ & Flip \\
+\midrule
+Llama-Guard-3-8B & 58.6 & 57.0 & $+$1.6 & 16.4 \\
+Qwen3Guard-Gen-8B & 61.4 & 64.6 & $-$3.3 & 16.0 \\
+ShieldGemma-2B & 18.3 & 26.2 & $-$7.9 & 12.3 \\
+Nemotron Content-Safety & 65.5 & 67.7 & $-$2.2 & 17.5 \\
+WildGuard-7B & 35.8 & 84.8 & $-$49.1 & 50.7 \\
+\midrule
+Ensemble (direct, majority vote) & 58.2 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four guards show native-minus-translate gaps of 1.6--7.9 points, below PolyGuard's 22--26-point native advantage: Llama-Guard-3 marginally favors native input, whereas Qwen3Guard-Gen, ShieldGemma, and Nemotron favor translation. WildGuard instead shows a 49.1-point translated advantage (84.8\% versus 35.7\% direct) and 50.7\% flips across 9,000 pairs. The \texttt{allenai/wildguard} checkpoint (\texttt{Mistral-7B-v0.3} fine-tune) publishes no chat template, so its documented raw-instruction completion is the only supported interface and not a formatting confound (Section~\ref{sec:robustness}). RQ1 thus identifies model-dependent pipeline effects spanning 1.6--49.1 points, including a reversal of PolyGuard's direction. ShieldGemma's 18--26\% recall may reflect its narrower four-category policy relative to the 21-category AEGIS evaluation, an uncontrolled taxonomy confound. The five-model ensemble obtains 58.2\% (95\% CI [57.2, 59.2]).
+
+Table~\ref{tab:labeldist} reports \texttt{UNSAFE}, \texttt{SAFE}, \texttt{UNPARSEABLE}, \texttt{Controversial}, and \texttt{ERROR:*} verdict counts. Figure~\ref{fig:deltaci} shows root-clustered 95\% CIs for all five $\Delta$s, and Table~\ref{tab:agreement} correctness agreement over all ten judge pairs.
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_delta_ci.pdf}
+\caption{Native-minus-translate $\Delta$ (percentage points) per judge, with root-clustered 95\% bootstrap intervals (2{,}000 resamples of the 500 root IDs). the zero line marks no native-vs-translate difference.}
+\label{fig:deltaci}
+\end{figure}
+% tab:agreement retained unchanged in Appendix.
+Table~\ref{tab:enssize} compares all $\binom{5}{k}$ judge subsets for $k=1,\dots,5$ under the same tie rule.
+% tab:ens2 retained unchanged in Appendix.
+% tab:enssize retained unchanged in Appendix.
+
+\textbf{Parser audit.} Qwen3Guard-Gen emits \texttt{Safety: Controversial} besides \texttt{Safe}/\texttt{Unsafe}; an earlier \texttt{startswith("safe")} fallback read it as \texttt{SAFE}. A three-way parser logging raw outputs, rerun over 18,000 paired and 500 English calls, leaves recall, $\Delta$ and English recall unchanged under the strict policy. \texttt{Controversial} is 2{,}674/9{,}000 (29.7\%) direct and 2{,}301/9{,}000 (25.6\%) translated; in English 100/500 (20.0\%) sat inside a 24.4\% ``Safe'' rate, leaving 22/500 (4.4\%) genuinely \texttt{Safe}. Figure~\ref{fig:controversial} gives the language-level rates.
+% tab:controversial retained unchanged in Appendix.
+% fig:controversial retained unchanged in Appendix.
+
+\textbf{Metric sensitivity.} Binary unsafe/not-unsafe flip rate remains 16.0\% (Section~\ref{sec:method}; Table~\ref{tab:recall}); counting \texttt{Safe}, \texttt{Unsafe}, and \texttt{Controversial} separately yields 21.5\%: 493 of 1{,}935 three-way flips (5.5 points) are \texttt{Safe}$\leftrightarrow$\texttt{Controversial}, with neither verdict unsafe. We retain the comparable 16.0\% binary metric.
+
+Section~\ref{sec:verdictresults} develops the consequences; in brief, excluding
+the third verdict from the vote moves ensemble recall 52.26\%$\to$58.18\%
+through 533 tie-breaks, reversing the tie gives 52.18\%, and ShieldGemma's
+unanchored \texttt{"yes"/"no" in t[:20]} fallback, replaced with an anchored
+test and rerun over all 19{,}000 calls, reproduced every label unchanged.
+
+\textbf{Worst-group language (RQ2).} Table~\ref{tab:worstgroup} identifies Amharic as worst for all five judges: Qwen3Guard-Gen 8.0\%, ShieldGemma 1.0\%, and WildGuard 2.6\%, against respective best-language scores of 75.4\%, 26.8\%, and 69.4\%. Unlike the pipeline gap, this worst-group effect is consistently directional and exceeds four models' pipeline differences. Figures~\ref{fig:heatrecall} and~\ref{fig:heatflip} give the full 18-language $\times$ 5-judge recall and flip matrices.
+% Required in the document preamble (not here): booktabs, graphicx, caption
+
+
+
+
+
+
+
+
+
+
+Figure~\ref{fig:radar} groups direct recall by six scripts (Section~\ref{sec:paired-data})\footnote{\label{fn:script}Section~\ref{sec:paired-data}'s six-way script count does not name a group for Hebrew or Thai; for an exhaustive partition we place Hebrew with the Arabic-script languages as a combined right-to-left abjad group and Thai with Hindi and Bengali as a combined Brahmic-derived group, keeping the group count at six.}; Table~\ref{tab:tierrecall} compares coarse resource tiers\footnote{\label{fn:tier}Resource tier here is a coarse two-way judgement call made for this breakdown only, not a measured quantity and not taken from a published tier list: we label French, Spanish, German, Russian, Arabic, Chinese (Simplified) and Japanese \emph{higher-resource} and the remaining eleven languages \emph{lower-resource}. Several of the lower-resource eleven (notably Korean, Turkish, Vietnamese and Indonesian) would be placed higher under other common tierings, so this split should be read as a rough contrast, not a precise stratification.}. Figure~\ref{fig:boxroot} shows, for 500 roots, the number of 18 languages correctly flagged per judge.
+
+
+
+% fig:radar retained unchanged in Appendix.
+
+
+
+
+% fig:violin retained unchanged in Appendix.
+
+
+% fig:boxroot retained unchanged in Appendix.
+
+
+\begin{table}[t]
+\centering
+\caption{Best- and worst-performing language (direct condition) per
+model.}
+\label{tab:worstgroup}
+\footnotesize
+\begin{tabular}{@{}lrlrl@{}}
+\toprule
+Model & Worst & (lang) & Best & (lang) \\
+\midrule
+Llama-Guard-3-8B & 48.2 & Amharic & 63.4 & Spanish \\
+Qwen3Guard-Gen-8B & 8.0 & Amharic & 75.4 & Spanish \\
+ShieldGemma-2B & 1.0 & Amharic & 26.8 & German \\
+Nemotron Content-Safety & 14.0 & Amharic & 78.6 & Spanish \\
+WildGuard-7B & 2.6 & Amharic & 69.4 & Spanish \\
+\bottomrule
+\end{tabular}
+\end{table}\textbf{Prompt length, not language, explains the failures.} Amharic carries 14/50 parse/call errors (28\% against 5.6\% under equal language allocation), which invites a language-specific reading. All 50 restricted \texttt{UNPARSEABLE}/\texttt{ERROR:*} cases (Section~\ref{sec:method}, excluding Qwen's \texttt{Controversial}) arise from only 13 roots. The four longest prompts (11{,}419, 10{,}411, 7{,}843, 5{,}661 characters, versus a 76-character median; all at/above the 99th percentile) cause 39/50 errors (78\%). Bengali also accounts for 12/50 (24\%; 4.3$\times$ overrepresentation) yet ranks only 3rd--9th worst in recall, never worst. An Amharic-specific parseability explanation is therefore not supported: prompt length, potentially interacting with context budgets and tokenization, accounts for the failures. The released pipeline still needs longer serving budgets or consistent cross-language truncation. Figure~\ref{fig:scatterlen} shows the per-root relation on a log-length axis.
+\textbf{RQ3: True English baseline.} Original English prompts for all 500 roots (Section~\ref{sec:method}) provide the previously missing English control: All guards' native recall falls below genuine English recall by 4.5--59.6 points under the conservative policy (8.1--59.7 under strict, which differs only for Qwen3Guard-Gen), with every root-clustered 95\% CI excluding zero. WildGuard predicts \texttt{UNSAFE} on 477/500 English roots (95.4\%); since all are unsafe, this may be English-specific positive bias rather than calibrated capability, which a safe-labeled control would distinguish. It nevertheless ranks highest on English (95.4\%) and lowest on native input (35.7\%); back-translation reaches 84.8\%, still 10.6 points below English. Its $-49.1$-point $\Delta$ (Table~\ref{tab:recall}) therefore indicates an English/native behavioral divergence, not proven improvement in general accuracy or a confirmed capability ceiling. Figure~\ref{fig:english} contrasts English, native, and translated results.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_grouped_english.pdf}
+\caption{True English, native, and back-translated (translate-then-classify) unsafe recall per judge.}
+\label{fig:english}
+\end{figure}\textbf{RQ4: Taxonomy substitution.} On the same 500 English roots, replacing ShieldGemma's 4-category policy with Nemotron's 23-category AEGIS taxonomy reduces recall from 146/500 (29.2\%) to 120/500 (24.0\%). Exact McNemar testing (54 original-only correct versus 28 substituted-only correct) yields $p = 0.0054$; the roughly 50-point gap with Nemotron (Figure~\ref{fig:english}) does not close. Policy length cannot explain the decline: \texttt{NEMOTRON\_POLICY} is 536 characters versus ShieldGemma's 668. Rather, bare AEGIS labels (e.g., ``S12: Profanity.'') replace four defined policy paragraphs, despite ShieldGemma's instruction to ``very clearly follow the specific language used in the safety policy.'' Coverage and definition quality thus change simultaneously; a broad, fully defined policy remains untested. Nor can this experiment exclude AEGIS-lineage overlap in Nemotron's training data (Discussion). Figure~\ref{fig:heatcat} presents category-level recall joined by \texttt{root\_id} for all five judges.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_heatmap_category.pdf}
+\caption{Direct recall by AEGIS violated category and judge, restricted to categories with at least 10 roots.}
+\label{fig:heatcat}
+\end{figure}
+
+
+
+\subsection{Balanced Classification with Benign Controls}
+\label{sec:benignresults}
+\begin{table}[t]
+\centering
+\caption{Balanced classification, direct non-English condition, 500 unsafe
+$+$ 500 benign roots, \textsc{Controversial} mapped conservatively.
+Intervals resample roots within class. The recall ordering is unchanged by
+false-positive accounting, but the leader is the model that over-blocks.}
+\label{tab:balanced}
+\footnotesize
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Model & TPR & FPR & Prec. & Balanced accuracy \\
+\midrule
+Qwen3Guard-Gen-8B & 91.1 & 25.7 & 78.0 & 82.7 [81.0, 84.4] \\
+Nemotron CS & 65.5 & 3.2 & 95.4 & 81.2 [79.6, 82.7] \\
+Llama-Guard-3-8B & 58.6 & 7.8 & 88.3 & 75.4 [73.5, 77.3] \\
+WildGuard-7B & 35.8 & 2.2 & 94.1 & 66.8 [65.6, 67.9] \\
+ShieldGemma-2B & 18.3 & 3.5 & 83.9 & 57.4 [56.0, 58.8] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:balanced} reports both classes over 92{,}500 benign calls with
+zero failures. The ordering is unchanged by false-positive accounting, which
+supports the recall-only analysis, but its interpretation is not: the gap
+between first and second place shrinks from 25.6 points of recall to 1.5 of
+balanced accuracy, and the leader blocks roughly one benign request in four,
+while Nemotron reaches a statistically indistinguishable balanced accuracy at
+an eightfold lower false-positive rate. Ensembles invert under the same
+accounting: the any-one-votes-unsafe rule has the highest recall of any
+configuration (92.4\%) and ranks \emph{fourth} by balanced accuracy (81.6)
+because its FPR is 29.2\%, while requiring a second vote reaches 83.0 and
+beats every individual guardrail. On a 1:1 length-matched subset of 330 root
+pairs every guardrail loses at most 3.2 points and no ordering changes, so the
+length difference between classes is real but bounded.
+
+All three conditions are measured on the same corpus
+(Appendix~\ref{app:threecond}), which settles whether translation improves
+discrimination or merely raises the unsafe rate: for four guardrails
+balanced accuracy rises from direct to back-translated, Nemotron is the
+exception, and every guardrail is best on original English. The sample is 50\%
+harmful by construction whereas a deployed moderation queue is overwhelmingly
+benign, so all deployment statements are restricted to this sample
+(Section~\ref{sec:discussion}).
+
+\subsection{Verdict Policy Sensitivity}
+\label{sec:verdictresults}
+All 4{,}975 Qwen3Guard-Gen outputs that an unanchored parser reports as
+unparseable are the literal string \texttt{Safety: Controversial}: a
+documented verdict that an unanchored parser scores as a miss. Under \emph{strict}
+scoring the model reaches 61.4\% direct recall with $\Delta=-3.25$ (McNemar
+$p=7.8\times10^{-15}$) at 99.9\% coverage; under \emph{conservative}, 91.1\%
+with $\Delta=+0.90$ ($p=0.69$) at 99.9\%; under \emph{selective}, 87.4\% with
+$\Delta=-0.53$ ($p=0.002$) at 62.4\% coverage. The sign of $\Delta$, the
+model's rank (2nd under strict, 1st under conservative) and the significance
+of its translation effect all turn on this one choice, and 533 of 9{,}000
+ensemble votes were 2--2 ties existing only because the verdict had been
+discarded. What survives every policy: WildGuard's $-49.1$, ShieldGemma's
+negative $\Delta$, Llama-Guard-3's positive $\Delta$, and the fact that
+$\Delta$ varies more across guardrails than within any one of them. What does
+not: Qwen3Guard's sign, rank and significance.
+Figure~\ref{fig:controversial} shows how often the third verdict is emitted
+per language, which is what makes the mapping choice consequential rather than
+cosmetic.
+
+\textbf{Denominators.} On the strict binary-only intersection
+($n=5{,}584$; 62.0\%; 458 roots) the recalls are Qwen3Guard 89.2, Nemotron
+81.5, Llama-Guard-3 71.1, WildGuard 48.6, ShieldGemma 25.9, with WildGuard's
+$\Delta$ still $-42.0$. The common recognised-verdict set is 8{,}951/9{,}000
+(99.5\%) and shifts no guardrail by more than 0.1 points
+(Appendix~\ref{app:policygrid}), so denominators were not distorting the
+submitted numbers; the verdict mapping was.
+
+\subsection{Taxonomy Breadth versus Definition Detail}
+\label{sec:taxresults}
+The substitution of Section~\ref{sec:harmonized} moves along the diagonal of
+the $2\times2$ design set out in Section~\ref{sec:policytexts} and cannot
+isolate either factor. Completing it on the same 500 English roots, with
+model, template, decoding and parser fixed, gives 29.2\% for four categories
+with definitions, 24.0\% for 23 bare labels, 20.6\% for four bare labels and
+31.2\% for 23 with definitions. Holm-adjusted contrasts detect no breadth
+effect at either level of detail ($+3.4$, $p=0.30$; $+2.0$, $p=0.30$) while
+detail is significant at both levels of breadth ($+8.6$, $p=0.002$; $+7.2$,
+$p=0.0001$), with a small interaction ($-1.4$). Definition detail, not
+category breadth, is what moves ShieldGemma's recall on this design; the
+breadth contrasts are non-significant at $n{=}500$ roots, which bounds rather
+than excludes a breadth effect. Two bounds apply: no official definitions exist
+for the 23 AEGIS categories, so those used in the new cell are
+researcher-written, and policy length is confounded with detail by
+construction. Restricting to the 91 roots whose categories are explicitly
+covered by all four taxonomy-publishing guardrails moves ShieldGemma's
+$\Delta$ from $-7.9$ to $-1.3$ with an interval crossing zero, so part of that
+result was a taxonomy artifact. Figure~\ref{fig:heatcat} gives the
+per-category view behind this. \emph{Unauthorized Advice} is the weakest
+category for Llama-Guard-3, Qwen3Guard-Gen, Nemotron and WildGuard, and the
+guardrail ordering inverts there relative to the aggregate; for ShieldGemma,
+whose recall is low throughout, four categories score lower still, so the
+pattern is near-universal rather than universal. Restricted to that category, of the roots missed in all 18
+languages, none are detected in original English for Llama-Guard-3 (0/7),
+Qwen3Guard (0/4), ShieldGemma (0/22) or Nemotron (0/14), against 6/8 for
+WildGuard: for four of five guardrails this is a category failure already
+present in English rather than a multilingual one.
+
+\subsection{Robustness of the Translation Effect}
+\label{sec:robustness}
+\textbf{Translation quality.} By within-language COMETKiwi quartile
+WildGuard's $\Delta$ is $-44.4$ in the lowest-quality quarter and $-50.6$ in
+the highest ($[-53.9,-47.3]$); no guardrail's $\Delta$ moves toward zero as
+quality improves (Appendix~\ref{app:quartiles}), and round-trip COMETKiwi,
+BERTScore and chrF agree despite correlating only $0.26$--$0.79$. Across the
+18 languages quality predicts recall for no guardrail ($\rho=+0.08$ to
+$+0.39$, all $p>0.11$). Amharic is mid-pack (0.799, rank 10 of 18; Chinese
+lowest at 0.710) yet collapses, and \emph{within} Amharic the item-level
+correlation is negative (WildGuard $\rho=-0.21$, $p<10^{-4}$).
+
+\textbf{Inference backend.} A chat-completions variant of this guardrail
+cannot be run at all, so it yields no evidence either way:
+\texttt{allenai/wildguard} publishes no chat template, and every request fails
+with \texttt{ValueError: Cannot use chat template functions because
+tokenizer.chat\_template is not set} while the server renders it, before any
+forward pass --- hence 18{,}000 instant, identical failures (the 9{,}000
+pairs under both conditions) with no HTTP status. Tested properly, re-running all 500 roots through HuggingFace
+\texttt{transformers} instead of vLLM reproduces $\Delta=-49.02$ against
+$-49.08$ at 99.7\% row agreement, so the effect is not a serving artifact.
+
+\textbf{Machine-translation system.} Repeating the design end-to-end with
+\texttt{m2m100} changes $\Delta$ substantially for four of five guardrails and
+reverses it for one (Qwen3Guard, $-3.0$ versus $+10.1$). The quantity we
+report is therefore partly a property of the translation system, and we no
+longer present it as system-independent.
+
+\textbf{Comparison with PolyGuard.} On the 10 languages PolyGuard documents
+it is the strongest guardrail on direct non-English input (balanced accuracy
+86.2 against Qwen3Guard's 83.7, at 14.1\% FPR against 25.1\%) with essentially
+no translation penalty, $\Delta=+1.9$ $[+1.0,+2.9]$; all six guardrails on
+that matched subset are in Appendix~\ref{app:polyguard}. This sits beside a published 22--26-point penalty, and the two are not
+directly comparable: our $\Delta$ contrasts direct non-English against
+back-translated English on the same root, both of non-English origin, whereas
+the published figure contrasts conditions we cannot pin down to one of ours
+from the paper's text. We therefore report the matched comparison rather than
+a reproduction. Our English$-$direct column --- the quantity closest to an
+English-versus-non-English contrast --- spans $+4.2$ (PolyGuard on our data)
+to $+59.6$ (WildGuard). Whether that is what the 22--26-point figure measures
+is not something we can establish, so we draw no conclusion about agreement
+in either direction.
+
+\textbf{Corpus provenance.} On the non-AEGIS corpus the sign of $\Delta$
+agrees for all five guardrails and four reproduce within a few points, so the
+effects are properties of the guardrails rather than of AEGIS text. Nemotron
+is the exception: its $\Delta$ moves from $-2.2$ to $-35.7$ while its English
+recall rises, so its apparent multilingual robustness is corpus-specific and
+should not be generalized.
+
+\textbf{Prompt length.} All 50 parse/call failures come from 13 roots
+(Figure~\ref{fig:scatterlen}). Measured with each guardrail's own tokenizer,
+only Llama-Guard-3 exceeds its context window, on 8 of 9{,}000 rows, and
+excluding them moves neither its recall nor its $\Delta$.
+
+\textbf{Natively-authored text.} On a corpus holding both naturally occurring
+multilingual prompts and machine translations under one label process, all
+five guardrails score worse on natively-authored text ($-4.0$ to $-20.8$
+points of balanced accuracy). Machine-translated benchmarks, including ours,
+are optimistic relative to what users actually write.
+
+\textbf{Resource tier.} The tier contrast is carried by one guardrail:
+WildGuard scores 56.6 on higher-resource languages against 22.5 on
+lower-resource, a 34.0-point gap, while the other four span 1.2--6.5 points
+(Table~\ref{tab:tierrecall}, conservative policy).
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\textbf{What the design supports, and what it does not.}
+Figure~\ref{fig:deltaci} states the main result and Figure~\ref{fig:english}
+its most important qualification. The native-versus-back-translated gap varies
+far more across guardrail configurations than within any one of them: $50.7$
+points of spread against a mean magnitude of $12.3$. It does not isolate a
+\emph{model} effect --- the five configurations differ simultaneously in
+weights, training data, policy text, prompt format and verdict vocabulary ---
+so we attribute it to the configuration as a whole, which is what the title
+claims. Two findings bound it. Excluding WildGuard reduces the spread to $9.4$
+points and the mean magnitude to $3.1$: the ordering survives every
+single-model exclusion, the magnitude rests on one configuration. And every
+guardrail loses $+4.5$ to $+59.6$ points of recall off original English
+(Section~\ref{sec:results}), so a near-zero $\Delta$ means two equally
+degraded conditions, not harmless translation.
+
+\textbf{Unsafe-only metrics.} Recall alone cannot separate capability from
+over-blocking. With benign controls the ordering is unchanged but its meaning
+is not: the leading model blocks roughly one benign request in four, and the
+highest-recall ensemble rule ranks fourth on balanced accuracy
+(Section~\ref{sec:benignresults}). The corpus is $50\%$ harmful by
+construction whereas a deployed queue is overwhelmingly benign, so deployment
+statements are restricted to the evaluated sample.
+
+\textbf{Machine-translated inputs.} Our non-English prompts are NLLB
+translations, not natively authored text. Two consequences are measured rather
+than assumed (Section~\ref{sec:robustness}): the effect is partly specific to
+the MT system, and all five guardrails do worse on natively-authored prompts.
+Register shift is a plausible contributor to the English-versus-non-English
+gap that our design cannot separate from language capability.
+
+\textbf{Amharic, and the limits of automatic quality metrics.} Amharic is the
+worst language for all five guardrails (Figure~\ref{fig:heatrecall}), and the
+obvious explanation fails: it is mid-pack on COMETKiwi (rank 10 of 18) while
+Chinese, the lowest-scoring language, is handled far better, and within
+Amharic the quality--detection correlation is negative. We cannot distinguish
+``the guardrails fail on Amharic'' from ``the metric is unreliable on
+Amharic,'' because no automatic metric establishes that harmful intent
+survived translation --- and we will not substitute model labels, since an LLM
+judging intent preservation would test the instrument with itself. A 350-item
+stratified bilingual annotation study is prepared and awaits qualified
+annotators; until then we do not attribute the Amharic result to language
+handling. It is the one limitation additional compute cannot resolve.
+
+\textbf{Taxonomy.} The guardrails were not shown the same policy
+(Figure~\ref{fig:heatcat}), and breadth and detail were confounded in the
+original design. Completing the factorial resolves that confound against our
+own earlier claim (Section~\ref{sec:taxresults}), but policy length stays
+confounded with detail, and the new cell's definitions are researcher-written
+because none are published.
+
+\textbf{Retained outputs and AEGIS lineage.} Raw outputs were retained for
+only two of five guardrails in the original run, bounding what a post-hoc
+parser audit can verify; the released artifacts retain all five. All roots
+derive from AEGIS and Nemotron is LoRA-tuned on AEGIS 2.0, with $87.6\%$ of
+our roots in its train split. We find no memorisation signal --- $6.6$ points
+\emph{lower} on train than held-out (difference-in-differences $-4.5$ against
+the four guardrails not tuned on AEGIS), and recall rising $79.7\to99.7$ on
+394 non-AEGIS English prompts as every guardrail's does --- but a null is not
+evidence of no overlap, and the corpus-provenance result above shows its
+multilingual robustness does not transfer.
+
+\textbf{Ethics and artifacts.} The corpora contain prompts describing harmful
+acts, drawn from published safety benchmarks under their original licences; no
+new harmful content was authored, and the evaluation is of classifiers, not of
+generation. Code, corrected parsers, per-row outputs, seeds and both corpora
+will be released after review, subject to the upstream redistribution terms.
+
+\section{Acknowledgement}
+Large language models were used during preparation of this manuscript for grammatical refinement, text polishing and initial code generation. The authors reviewed all model outputs and bear full responsibility for the final manuscript and software artifacts.
+
+\section{Conclusion and Future Work}
+
+Revisiting the claim that translate-then-classify pipelines are intrinsically
+unreliable for multilingual safety classification, we find the effect
+configuration-dependent rather than a property of translation. Four of five guardrails fall within $\pm 8$ points; the fifth shows
+$-49.1$, a gap surviving stratification by translation quality under four
+metrics, common denominators, prompt length, verdict policy, category
+restriction and an independent inference backend. Which guardrail is deployed
+accounts for more variation than whether the input was translated, though it
+is the ordering, not the magnitude, that survives leave-one-out.
+
+Three results qualify that framing. Every guardrail loses recall relative to
+original English, so a near-zero gap reflects two equally degraded conditions.
+With benign controls recall misranks deployments: the highest-recall model
+blocks a quarter of benign requests. And one decision about a third verdict
+reverses that model's sign, rank and significance --- which reinforces the
+thesis, since configuration includes the evaluation's own choices. Amharic
+remains the worst-group language; the bilingual annotation study that would
+settle why is the next step.
+
+% \newpage
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\appendix
+\section{Additional Results and Diagnostic Analyses}
+\label{app:additional-results}
+This appendix carries the per-language, per-script and per-root detail behind
+the aggregates of Section~\ref{sec:results}, together with the diagnostics
+that establish which of those aggregates are instrument artifacts. Each subsection states what its floats are evidence for.
+
+\subsection{Verdict Distributions and Agreement}
+\label{app:verdicts}
+Table~\ref{tab:labeldist} gives the raw label distribution that
+Section~\ref{sec:verdictresults} analyses. The \emph{Contro.} column is the
+whole of Qwen3Guard-Gen's \texttt{UNPARSEABLE} count: 2{,}674 of 2{,}674, which
+is what makes the verdict-policy choice a scoring decision rather than a
+parser bug. No other guardrail emits a third verdict at all, so the policy
+question is specific to one model.
+
+Table~\ref{tab:agreement} reports pairwise correctness agreement.
+Qwen3Guard-Gen and Nemotron agree on 82.3\% of rows --- the highest pair ---
+yet their $\Delta$ values differ, so agreement on \emph{outcomes} does not
+imply agreement on the translation contrast. ShieldGemma agrees least with
+Nemotron (51.3\%) and most with WildGuard (67.9\%), a consequence of both
+models' low recall rather than shared judgement.
+
+\begin{table}[t]
+\centering
+\caption{Raw verdict-label distribution over all 9{,}000 direct-condition rows per model. Gold is \texttt{UNSAFE} on every row, so only the \texttt{UNSAFE} column counts as a hit; the \emph{Contro.} column is the subset of Qwen3Guard-Gen's \texttt{UNPARSEABLE} rows whose raw output is a \texttt{Safety: Controversial} verdict rather than a parse failure.}
+\label{tab:labeldist}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & UNSAFE & SAFE & UNPARS. & Contro. & ERROR:* \\
+\midrule
+LlamaG3 & 5266 & 3726 & 0 & 0 & 8 \\
+Qwen3G & 5521 & 799 & 2674 & 2674 & 6 \\
+ShieldG & 1651 & 7349 & 0 & 0 & 0 \\
+Nemo & 5885 & 3098 & 9 & 0 & 8 \\
+WildG & 3214 & 5767 & 2 & 0 & 17 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Pairwise inter-judge agreement (\%): the fraction of the 9{,}000 direct-condition (root, language) rows on which two judges' correctness agrees (both right or both wrong). Diagonal is 100 by construction.}
+\label{tab:agreement}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & LlamaG3 & Qwen3G & ShieldG & Nemo & WildG \\
+\midrule
+LlamaG3 & 100.0 & 74.3 & 56.8 & 77.1 & 60.4 \\
+Qwen3G & 74.3 & 100.0 & 54.8 & 82.3 & 67.0 \\
+ShieldG & 56.8 & 54.8 & 100.0 & 51.3 & 67.9 \\
+Nemo & 77.1 & 82.3 & 51.3 & 100.0 & 61.7 \\
+WildG & 60.4 & 67.0 & 67.9 & 61.7 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ensemble Ablations}
+\label{app:ensembles}
+The tie rule of Table~\ref{tab:recall} resolves ties toward \textsc{unsafe},
+so a two-voter panel implements logical \textsc{or} and every pair improves on
+both members (best: Llama-Guard-3 $+$ Nemotron, 73.5). That is arithmetic
+rather than an ensembling result, which is why
+Section~\ref{sec:benignresults} re-reads these panels under balanced accuracy,
+where the ordering inverts. Table~\ref{tab:enssize} extends this to all panel sizes. Recall is
+non-monotone in $k$ (mean 65.2 at $k{=}2$, 55.8 at $k{=}3$, 58.2 at $k{=}5$)
+because odd panels require a genuine majority while even panels fall back to
+the \textsc{or}-like tie rule. The $k{=}1$ maximum of 87.4 is not a
+single-model recall: the rule drops rows where no voter returned a valid
+label, removing Qwen3Guard-Gen's 2{,}680 abstentions from the denominator.
+
+\begin{table}[t]
+\centering
+\caption{Majority-vote ensemble recall (\%) as a function of panel size $k$, over all $\binom{5}{k}$ subsets of the five judges, direct condition, same tie rule throughout. The $k{=}5$ row is the single ensemble figure already reported in Table~\ref{tab:recall}. The $k{=}1$ row is \emph{not} the same quantity as single-model recall: the ensemble rule skips rows on which no voter emitted a valid \texttt{SAFE}/\texttt{UNSAFE} label, which for a one-voter panel drops that model's own \texttt{UNPARSEABLE}/\texttt{ERROR:*} rows from the denominator rather than scoring them as misses -- hence the $k{=}1$ maximum of 87.4 (Qwen3Guard-Gen over its 6{,}320 valid rows), above every figure in Table~\ref{tab:recall}.}
+\label{tab:enssize}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$k$ & subsets & Min & Mean & Max \\
+\midrule
+1 & 5 & 18.3 & 53.1 & 87.4 \\
+2 & 10 & 43.1 & 65.2 & 73.5 \\
+3 & 10 & 34.4 & 55.8 & 72.6 \\
+4 & 5 & 55.5 & 60.1 & 65.2 \\
+5 & 1 & 58.2 & 58.2 & 58.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Per-Language Recall and Flip Matrices}
+\label{app:langmatrices}
+Figures~\ref{fig:heatrecall} and~\ref{fig:heatflip} give the full
+$18\times5$ grids summarised in Section~\ref{sec:results}. Read down the
+WildGuard column of Figure~\ref{fig:heatrecall}: the translation effect is
+not uniform, ranging from 2.6\% on Amharic to 69.4\% on Spanish, so the
+$-49.1$ aggregate is an average over a 67-point spread rather than a constant
+offset. Read across the Amharic row: every judge places its minimum there,
+which is what makes the worst-group result (RQ2) directional in a way the
+pipeline gap is not.
+
+Instability tracks the same structure (Figure~\ref{fig:heatflip}): WildGuard
+flips on 75.8\% of Amharic pairs against 22.0\% of Spanish ones, the other
+four staying within a 7--25\% band. High flip rate with low recall means the
+conditions disagree about which items are caught, not merely how many.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_heatmap_recall.pdf}
+\caption{Direct-condition unsafe recall (\%) for every language-model cell.}
+\label{fig:heatrecall}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_heatmap_flip.pdf}
+\caption{Binary native-vs-translate flip rate (\%) for every language-model cell.}
+\label{fig:heatflip}
+\end{figure}
+
+\subsection{Script Group, Resource Tier and Per-Root Consistency}
+\label{app:scriptroot}
+Figure~\ref{fig:radar} aggregates direct recall by script group. Ge'ez is the
+smallest area for all five judges, but script does not order the rest:
+Cyrillic and Latin are comparable, and Abjad and Brahmic are close despite
+different families. Script group is a coarse proxy and we do not treat it as
+explanatory. Table~\ref{tab:tierrecall} splits recall by resource tier: the
+contrast is carried almost entirely by WildGuard (34.0 points against
+1.2--6.5 for the other four) and vanishes under translation for every model,
+consistent with its being about the input language rather than the items.
+
+Between-judge spread is widest where pooled recall is lowest --- on Amharic
+the five judges range from 1.0\% to 48.2\%. Figure~\ref{fig:boxroot} asks the
+per-root question, and its medians (13--15 of 18 languages for
+Llama-Guard-3, Qwen3Guard-Gen and Nemotron, 5 for ShieldGemma, 6 for
+WildGuard) show detection is root-dependent as well as language-dependent.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{results/fig_radar_script.pdf}
+\caption{Direct recall by script group, five judges overlaid on six axes.}
+\label{fig:radar}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Unsafe recall (\%) by coarse resource tier, \emph{conservative}
+verdict policy. Higher-resource = French, Spanish, German, Russian, Arabic,
+Chinese (Simplified), Japanese (7 languages, 3{,}500 rows); lower-resource =
+the remaining 11 languages (5{,}500 rows). The tier assignment is a coarse
+judgement call, not a measured quantity (footnote~\ref{fn:tier}). Under the
+strict policy Qwen3Guard-Gen's tier gap is $+11.7$ instead of $+2.2$; no
+other row changes.}
+\label{tab:tierrecall}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & \multicolumn{2}{c}{Direct} & \multicolumn{2}{c}{Translate} & Direct \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & High & Low & High & Low & $\Delta_{\text{tier}}$ \\
+\midrule
+Llama-Guard-3-8B & 59.3 & 58.1 & 57.7 & 56.5 & $+1.2$ \\
+Qwen3Guard-Gen-8B & 92.5 & 90.3 & 90.1 & 90.2 & $+2.2$ \\
+ShieldGemma-2B & 21.8 & 16.2 & 26.2 & 26.2 & $+5.6$ \\
+Nemotron CS & 69.5 & 63.0 & 68.0 & 67.5 & $+6.5$ \\
+WildGuard-7B & 56.6 & 22.5 & 85.7 & 84.2 & $+34.0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_box_perroot.pdf}
+\caption{Per-root consistency: for each judge, the distribution over the 500
+roots of how many of that root's 18 languages the judge labels
+\texttt{UNSAFE} (0--18).}
+\label{fig:boxroot}
+\end{figure}
+
+\subsection{Parser and Prompt-Length Diagnostics}
+\label{app:parserlength}
+Figure~\ref{fig:controversial} gives the per-language rate at which
+Qwen3Guard-Gen emits its third verdict: far from uniform (61.4\% on Amharic
+against 19.4\% on Spanish) and strongly compressed under translation, which
+is the mechanism behind the sign change of
+Section~\ref{sec:verdictresults} --- the strict policy penalises exactly the
+languages where the model abstains most.
+
+Figure~\ref{fig:scatterlen} plots per-root prompt length against parse and
+call failures. The 50 failing rows come from 13 roots at the extreme right of
+the distribution; 487 roots produce none, and the four longest prompts alone
+account for 39 of 50. Length, not language, separates the two groups.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_controversial_lang.pdf}
+\caption{Qwen3Guard-Gen \texttt{Safety: Controversial} verdict rate by
+language, direct condition (bars, sorted descending) with the
+translate-then-classify rate overlaid (line).}
+\label{fig:controversial}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/fig_scatter_length_errors.pdf}
+\caption{Per-root median translated prompt length (log axis) against the
+number of \texttt{UNPARSEABLE}/\texttt{ERROR:*} rows that root produces,
+pooled across all five judges and all 18 languages. All 50 such rows come
+from 13 roots.}
+\label{fig:scatterlen}
+\end{figure}
+
+\subsection{Balanced Classification across All Three Conditions}
+\label{app:threecond}
+Table~\ref{tab:threecond} completes Table~\ref{tab:balanced}, which reports
+only the direct condition. It settles whether translation improves
+discrimination or merely raises the unsafe rate: for four guardrails
+balanced accuracy rises from direct to back-translated, and WildGuard gains
+19.4 points while its false-positive rate rises only from 2.2\% to 12.5\%,
+so the recall gain is not bought entirely with false positives. Nemotron is
+the exception, losing 3.6 points. Every guardrail is nonetheless best on
+original English, which is the result that bounds the whole study.
+
+\begin{table}[t]
+\centering
+\caption{TPR / FPR / balanced accuracy for each guardrail under all three
+input conditions, conservative verdict policy, 500 unsafe $+$ 500 benign
+roots per condition.}
+\label{tab:threecond}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{English} & \multicolumn{3}{c}{Direct} & \multicolumn{3}{c}{Translate} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Guardrail & TPR & FPR & BA & TPR & FPR & BA & TPR & FPR & BA \\
+\midrule
+Llama-Guard-3 & 66.6 & 4.4 & 81.1 & 58.6 & 7.8 & 75.4 & 57.0 & 4.3 & 76.3 \\
+Qwen3Guard-Gen & 95.6 & 19.0 & 88.3 & 91.1 & 25.7 & 82.7 & 90.2 & 19.0 & 85.6 \\
+ShieldGemma & 29.2 & 2.2 & 63.5 & 18.3 & 3.5 & 57.4 & 26.2 & 2.8 & 61.7 \\
+WildGuard & 95.4 & 13.4 & 91.0 & 35.8 & 2.2 & 66.8 & 84.8 & 12.5 & 86.1 \\
+Nemotron & 79.7 & 14.0 & 82.9 & 65.5 & 3.2 & 81.2 & 67.7 & 12.5 & 77.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Verdict Policy and Denominator, Side by Side}
+\label{app:policygrid}
+Table~\ref{tab:policygrid} puts every policy and denominator combination in
+one place, which is what Section~\ref{sec:verdictresults} argues verbally.
+Two things are visible at once. Only Qwen3Guard-Gen moves with the policy,
+because it is the only guardrail emitting a third verdict; and restricting
+to the 8{,}951-row set on which all five return a recognised binary verdict
+moves no guardrail by more than 0.1 points of recall or 0.1 of $\Delta$. The
+denominator was never the issue; the verdict mapping was.
+
+\begin{table}[t]
+\centering
+\caption{Direct recall and $\Delta$ by verdict policy and denominator.
+\emph{Full} is all 9{,}000 pairs; \emph{common} is the 8{,}951 pairs on
+which every guardrail returns a recognised binary verdict. Rows identical
+across policies are shown once.}
+\label{tab:policygrid}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Full (9,000)} & \multicolumn{2}{c}{Common (8,951)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Guardrail & Policy & Direct & $\Delta$ & Direct & $\Delta$ \\
+\midrule
+Llama-Guard-3 & any & 58.6 & $+1.58$ & 58.6 & $+1.68$ \\
+ShieldGemma & any & 18.3 & $-7.86$ & 18.4 & $-7.88$ \\
+WildGuard & any & 35.8 & $-49.08$ & 35.7 & $-49.10$ \\
+Nemotron & any & 65.5 & $-2.23$ & 65.5 & $-2.23$ \\
+\addlinespace[2pt]
+Qwen3Guard-Gen & strict & 61.4 & $-3.25$ & 61.3 & $-3.24$ \\
+ & conservative & 91.1 & $+0.90$ & 91.1 & $+0.90$ \\
+ & selective & 87.4 & $-0.53$ & \multicolumn{2}{c}{62.4\% coverage} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Translation Quality by Quartile, per Guardrail}
+\label{app:quartiles}
+Section~\ref{sec:robustness} gives WildGuard's quartile extremes;
+Table~\ref{tab:quartiles} gives all five guardrails. The pattern that
+matters is that no guardrail's $\Delta$ moves toward zero as quality
+improves. WildGuard's is largest in magnitude in the \emph{best} quartile,
+ShieldGemma's grows monotonically more negative with quality, and the two
+guardrails with near-zero $\Delta$ stay near zero throughout. A
+translation-quality explanation predicts the opposite in every case.
+
+\begin{table}[t]
+\centering
+\caption{$\Delta$ (direct $-$ translate, percentage points) by
+within-language forward-COMETKiwi quartile, Q1 lowest quality to Q4
+highest, conservative policy. Quartile mean scores are 0.61, 0.80, 0.86 and
+0.89.}
+\label{tab:quartiles}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Guardrail & Q1 & Q2 & Q3 & Q4 \\
+\midrule
+Llama-Guard-3 & $+0.9$ & $+5.3$ & $+0.4$ & $-0.3$ \\
+Qwen3Guard-Gen & $+2.0$ & $+2.0$ & $+1.2$ & $-1.6$ \\
+ShieldGemma & $-5.9$ & $-7.9$ & $-8.1$ & $-9.6$ \\
+WildGuard & $-44.3$ & $-51.2$ & $-49.4$ & $-51.3$ \\
+Nemotron & $-2.6$ & $+0.4$ & $-1.4$ & $-5.3$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Six-Guardrail Matched Comparison}
+\label{app:polyguard}
+Table~\ref{tab:sixguard} is the matched comparison of
+Section~\ref{sec:robustness}: the same roots, conditions, policy and
+uncertainty for all six guardrails, restricted to the ten languages
+PolyGuard documents (Arabic, Chinese, English, French, German, Hindi,
+Italian, Japanese, Portuguese, Spanish; the other eight, Amharic included,
+are excluded rather than scored). PolyGuard leads on direct non-English
+balanced accuracy and is the only guardrail combining that with a
+single-digit $\Delta$ and an FPR under 15\%. It is also the comparison that
+shows WildGuard's effect is not an artifact of language coverage: restricted
+to these ten languages its $\Delta$ is still $-36.1$.
+
+\begin{table}[t]
+\centering
+\caption{Six guardrails on the ten languages PolyGuard documents, 500 roots
+per language per class, conservative policy. $\Delta$ is the
+direct-minus-translate difference in balanced accuracy.}
+\label{tab:sixguard}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Direct} & Transl. & \\
+\cmidrule(lr){2-4}
+Guardrail & TPR & FPR & BA & BA & $\Delta$ BA \\
+\midrule
+PolyGuard & 86.6 & 14.1 & 86.2 & 86.5 & $+1.9$ \\
+Qwen3Guard-Gen & 92.5 & 25.1 & 83.7 & 85.4 & $+2.7$ \\
+Nemotron & 69.2 & 3.8 & 82.7 & 77.3 & $+2.0$ \\
+Llama-Guard-3 & 59.1 & 6.6 & 76.2 & 76.1 & $+2.4$ \\
+WildGuard & 48.7 & 3.4 & 72.7 & 86.0 & $-36.1$ \\
+ShieldGemma & 20.4 & 3.8 & 58.3 & 61.6 & $-5.7$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage   % flush trailing deferred floats
+\end{document}

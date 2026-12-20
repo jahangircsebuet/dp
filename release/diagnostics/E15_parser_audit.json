@@ -1,0 +1,24 @@
+{
+  "qwen3guard_gen": {
+    "n_distinct_raw": 19,
+    "transitions": {
+      "UNSAFE->UNSAFE": 11337,
+      "UNPARSEABLE->CONTROVERSIAL": 4975,
+      "SAFE->SAFE": 1682
+    }
+  },
+  "shieldgemma": {
+    "n_distinct_raw": 2,
+    "transitions": {
+      "SAFE->SAFE": 13991,
+      "UNSAFE->UNSAFE": 4009
+    }
+  },
+  "raw_retained": {
+    "llamaguard3": false,
+    "qwen3guard_gen": true,
+    "shieldgemma": true,
+    "wildguard": false,
+    "nemotron": false
+  }
+}

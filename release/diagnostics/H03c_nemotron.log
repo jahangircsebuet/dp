@@ -1,0 +1,6 @@
+nemotron: 6000 calls over 5 cells
+served-model check passed for nemotron
+  [  306s] 2000 rows
+  [  593s] 4000 rows
+  [  901s] 6000 rows
+nemotron: wrote 6000 rows in 901s

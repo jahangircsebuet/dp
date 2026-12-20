@@ -1,0 +1,11 @@
+\begin{table}[t]\centering
+\caption{E15: parser audit. The submitted Qwen3Guard parser mapped \textsc{Controversial} --- a documented third verdict --- to \textsc{Unparseable}, which downstream code counted as a detection failure. Re-parsing the retained raw outputs recovers 4{,}975 verdicts. Raw outputs were retained for only two of the five guardrails, so the other three cannot be re-parsed without rerunning inference.}
+\label{tab:parser}\footnotesize
+\begin{tabular}{llr}\toprule
+Guardrail & Raw outputs retained & Verdicts changed \\\midrule
+LlamaGuard-3 & \textbf{no} & n/a (cannot re-parse) \\
+Qwen3Guard & yes & 4{,}975 \\
+ShieldGemma & yes & 0 \\
+WildGuard & \textbf{no} & n/a (cannot re-parse) \\
+Nemotron & \textbf{no} & n/a (cannot re-parse) \\
+\bottomrule\end{tabular}\end{table}

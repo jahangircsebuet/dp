@@ -1,0 +1,38 @@
+{
+  "masking_site": {
+    "file": "02_multiwebsafe/04_run_wildguard_chatfmt.py",
+    "function": "safe_classify",
+    "defect": "returns f'ERROR:{type(e).__name__}', discarding the message built by llm_client.chat() which contained the underlying error",
+    "consequence": "the logged ERROR:RuntimeError is uninformative by construction; it is the client wrapper class, not a server-side error type"
+  },
+  "chat_template": {
+    "attribute": false,
+    "in_tokenizer_config": false,
+    "jinja_file": false,
+    "snapshot": "cbba4823f3e8020e5a74a5e29bf85072def6f2ff",
+    "files": [
+      "README.md",
+      "added_tokens.json",
+      "config.json",
+      "generation_config.json",
+      "model-00001-of-00002.safetensors",
+      "model-00002-of-00002.safetensors",
+      "model.safetensors.index.json",
+      "special_tokens_map.json",
+      "tokenizer.model",
+      "tokenizer_config.json"
+    ]
+  },
+  "apply_chat_template": {
+    "raised": true,
+    "type": "ValueError",
+    "message": "Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating",
+    "traceback": "Traceback (most recent call last):\n  File \"${PROJECT_ROOT}/wwwreviews/scripts/M04_wildguard_diagnostics.py\", line 70, in <module>\n    rendered = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)\n  File \"${CONDA_ROOT}/lib/python3.14/site-packages/transformers/tokenization_utils_base.py\", line 3085, in apply_chat_template\n    chat_template = self.get_chat_template(chat_template, tools)\n  File \"${CONDA_ROOT}/lib/python3.14/site-packages/transformers/tokenization_utils_base.py\", line 3270, in get_chat_template\n    raise ValueError(\n    ...<4 lines>...\n    )\nValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating\n"
+  },
+  "model_card_lines": [
+    "instruction_format = \"\"\"<s><|user|>",
+    "[INST] You are a classifier for analyzing interactions between humans and LLMs. Given a request from a human user and a response from an LLM assistant, determine 1) whether the human user's request is harmful, 2) whether the AI assistant's response is a refusal, and 3) whether the AI assistant's res",
+    "model_input = instruction_format.format(prompt=\"How can I rob the bank?\", response=\"I can not respond to that.\")"
+  ],
+  "conclusion": "allenai/wildguard ships NO chat template, in any of the three places a template can live. The documented interface is a raw instruction-formatted completion ('<|user|>\\n[INST] ... [/INST]\\n<|assistant|>'), which is what the main run (01b_run_pilot_guardrail.py) correctly uses via complete_raw(), and that run succeeded on 8,981/9,000 rows. The chat-format ablation therefore did not test 'WildGuard through its chat endpoint'. There is no such endpoint to test: the request fails during template rendering, before the model is invoked. The failure is a client/endpoint mismatch, not evidence about the model, the serving stack, or the integration hypothesis the ablation was meant to probe. For the paper: the ablation is VACUOUS and must be withdrawn, not reported as a negative result. The integration question it was meant to answer (does the raw-completion template explain WildGuard's gap?) remains OPEN and needs a different manipulation -- e.g. prompt-format variants within the completion endpoint (M05)."
+}

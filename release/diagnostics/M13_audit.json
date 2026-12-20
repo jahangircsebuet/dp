@@ -1,0 +1,37 @@
+{
+  "families": {
+    "F1 per-guard translation effect": {
+      "k": 5,
+      "test": "McNemar on root-collapsed discordance",
+      "correction": "Holm",
+      "where": "E04/E07 Delta per guardrail"
+    },
+    "F2 taxonomy factorial contrasts": {
+      "k": 5,
+      "test": "McNemar exact binomial",
+      "correction": "Holm",
+      "where": "M06 (applied: see taxonomy_factorial.csv)"
+    },
+    "F3 quality-quartile contrasts": {
+      "k": 20,
+      "test": "clustered bootstrap CI",
+      "correction": "intervals reported, no p-values claimed",
+      "where": "E02/E03"
+    },
+    "F4 regression coefficients": {
+      "k": 12,
+      "test": "cluster-robust Wald",
+      "correction": "none applied; coefficients are exploratory",
+      "where": "M10"
+    },
+    "F5 language-level correlations": {
+      "k": 5,
+      "test": "Spearman across 18 languages",
+      "correction": "none needed; all null",
+      "where": "E11"
+    }
+  },
+  "mean_width_ratio_clustered_over_row": 3.044,
+  "unit_tests_passed": true,
+  "failures": []
+}

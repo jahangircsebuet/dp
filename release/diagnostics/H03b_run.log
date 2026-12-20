@@ -1,0 +1,79 @@
+W1217 09:09:23.055000 1130018 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1217 09:09:23.083000 1130018 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+1200 rows, 1200 to back-translate with NLLB
+loading facebook/nllb-200-3.3B ...
+
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]
+Loading weights:  45%|████▌     | 458/1016 [00:00<00:00, 4549.07it/s]
+Loading weights:  90%|████████▉ | 913/1016 [00:00<00:00, 2932.33it/s]
+Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 2660.29it/s]
+language codes: {'Thai': 'tha_Thai', 'Bengali': 'ben_Beng', 'Amharic': 'amh_Ethi', 'Persian': 'pes_Arab', 'French': 'fra_Latn', 'Spanish': 'spa_Latn'}
+Traceback (most recent call last):
+  File "${PROJECT_ROOT}/wwwreviews/scripts/H03b_backtranslate_nllb.py", line 58, in <module>
+    g = model.generate(**enc, max_new_tokens=384, num_beams=4,
+                       forced_bos_token_id=tok.convert_tokens_to_ids(EN))
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/generation/utils.py", line 2705, in generate
+    model_kwargs = self._prepare_encoder_decoder_kwargs_for_generation(
+        inputs_tensor, model_kwargs, model_input_name, generation_config
+    )
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/generation/utils.py", line 975, in _prepare_encoder_decoder_kwargs_for_generation
+    model_kwargs["encoder_outputs"]: ModelOutput = encoder(**encoder_kwargs)
+                                                   ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/utils/output_capturing.py", line 286, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/models/m2m_100/modeling_m2m_100.py", line 580, in forward
+    hidden_states = encoder_layer(
+        hidden_states,
+        attention_mask,
+        **kwargs,
+    )
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/models/m2m_100/modeling_m2m_100.py", line 363, in forward
+    hidden_states, _ = self.self_attn(
+                       ~~~~~~~~~~~~~~^
+        hidden_states=hidden_states,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        attention_mask=attention_mask,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/models/m2m_100/modeling_m2m_100.py", line 312, in forward
+    attn_output, attn_weights = attention_interface(
+                                ~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "${CONDA_ROOT}/lib/python3.14/site-packages/transformers/integrations/sdpa_attention.py", line 158, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+        query,
+    ...<6 lines>...
+        **sdpa_kwargs,
+    )
+RuntimeError: cuDNN Frontend error: CUDNN_BACKEND_TENSOR_DESCRIPTOR cudnnFinalize failedptrDesc->finalize() cudnn_status: CUDNN_STATUS_SUBLIBRARY_VERSION_MISMATCH

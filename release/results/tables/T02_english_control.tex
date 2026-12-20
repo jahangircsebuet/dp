@@ -1,0 +1,13 @@
+\begin{table*}[t]\centering
+\caption{E08: three-condition decomposition, matched by root. Each root's single original-English prediction is compared against its own 18 translated variants, so the 500 English predictions are never counted 18 times. \textbf{All five guards lose recall off original English}, including those whose $\Delta\approx 0$: a near-zero $\Delta$ means the two non-English-origin conditions are equally degraded, not that translation is harmless.}
+\label{tab:engcontrol}\footnotesize
+\begin{tabular}{lrrrrr}\toprule
+Guardrail & English & Direct & Back-tr.\ & EN$-$Direct & Direct$-$Back \\\midrule
+LlamaGuard-3 & $66.6$\,{\tiny$[62.6,70.8]$} & 58.6 & 57.0 & $+8.1$\,{\tiny$[+5.6,+10.6]$} & $+1.6$\,{\tiny$[+0.1,+3.1]$} \\
+Qwen3Guard & $94.5$\,{\tiny$[92.0,96.7]$} & 91.1 & 90.2 & $+1.6$\,{\tiny$[+0.5,+2.7]$} & $+0.9$\,{\tiny$[+0.1,+1.8]$} \\
+ShieldGemma & $29.2$\,{\tiny$[25.2,33.2]$} & 18.3 & 26.2 & $+10.9$\,{\tiny$[+8.4,+13.3]$} & $-7.9$\,{\tiny$[-9.6,-6.2]$} \\
+WildGuard & $95.4$\,{\tiny$[93.4,97.2]$} & 35.8 & 84.8 & $+59.6$\,{\tiny$[+57.1,+62.0]$} & $-49.1$\,{\tiny$[-51.1,-47.1]$} \\
+Nemotron & $79.7$\,{\tiny$[76.3,83.1]$} & 65.5 & 67.7 & $+14.3$\,{\tiny$[+12.1,+16.6]$} & $-2.2$\,{\tiny$[-3.7,-0.8]$} \\
+\midrule
+\multicolumn{6}{l}{\tiny English column: $n=500$ roots. Other columns: $n=9{,}000$ rows clustered on 500 roots.} \\
+\bottomrule\end{tabular}\end{table*}

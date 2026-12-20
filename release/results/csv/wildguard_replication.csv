@@ -1,0 +1,5 @@
+run,direct,direct_lo,direct_hi,translate,delta,delta_lo,delta_hi,flip,n
+submitted (vLLM),35.79,33.59,38.01,84.79,-49.08,-51.12,-47.09,50.68,9000
+independent (HF transformers),35.84,33.68,38.07,84.74,-49.02,-51.04,-47.03,50.61,9000
+agreement:direct,99.72,,,,,,,,8937
+agreement:translate,99.82,,,,,,,,9000

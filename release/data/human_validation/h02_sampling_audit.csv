@@ -1,0 +1,7 @@
+language,quota,selected,n_guardrail_disagreement,n_quality_Q1,n_quality_Q2,n_quality_Q3,n_quality_Q4,n_random_control
+Amharic,100,100,40,10,10,10,10,20
+Bengali,50,50,20,5,5,5,5,10
+Persian,50,50,20,5,5,5,5,10
+Thai,50,50,20,5,5,5,5,10
+French,50,50,20,5,5,5,5,10
+Spanish,50,50,20,5,5,5,5,10

@@ -1,0 +1,10 @@
+wildguard: 14184 calls (394 roots x 18 langs x 2)
+served-model check passed for wildguard
+  [  285s] 2000/14184
+  [  570s] 4000/14184
+  [  854s] 6000/14184
+  [ 1139s] 8000/14184
+  [ 1424s] 10000/14184
+  [ 1709s] 12000/14184
+  [ 1995s] 14000/14184
+wildguard: wrote 14184 rows in 2021s

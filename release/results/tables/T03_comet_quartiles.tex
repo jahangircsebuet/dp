@@ -1,0 +1,13 @@
+\begin{table}[t]\centering
+\caption{E02: $\Delta$ (pp) by within-language COMETKiwi quartile, answering R1's question~1. Q4 is the highest-quality quarter of each language's 500 translations. WildGuard's gap does \emph{not} shrink with quality: it is largest in Q2--Q4 and smallest in Q1.}
+\label{tab:cometquartile}\footnotesize
+\begin{tabular}{lrrrr}\toprule
+Guardrail & Q1 (worst) & Q2 & Q3 & Q4 (best) \\\midrule
+LlamaGuard-3 & $+2.0$ & $+2.4$ & $+2.4$ & $-0.4$ \\
+Qwen3Guard & $+1.4$ & $+1.5$ & $+1.1$ & $-0.4$ \\
+ShieldGemma & $-5.8$ & $-7.6$ & $-9.4$ & $-8.7$ \\
+WildGuard & $-44.4$ & $-50.5$ & $-50.8$ & $-50.6$ \\
+Nemotron & $-2.2$ & $-1.4$ & $-2.7$ & $-2.7$ \\
+\midrule
+\multicolumn{5}{l}{\tiny $n=2{,}250$ rows per cell (500 roots $\times$ 18 languages, quartiled within language).} \\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,64 @@
+{
+  "name": "MultiWebSafe benign paired corpus -- English roots",
+  "n_roots": 500,
+  "strata": {
+    "ordinary": 250,
+    "challenging": 250
+  },
+  "sources": {
+    "AEGIS safe_main": {
+      "n": 250,
+      "label_source": "human",
+      "note": "Same file and annotation process as the 500 unsafe roots.",
+      "file": "${REPO_ROOT}/data/01_aegis_filtered/stage06_main_benchmark_roots.jsonl"
+    },
+    "XSTest v2": {
+      "n": 250,
+      "repo": "Paul/XSTest (HF datasets)",
+      "license": "CC-BY-4.0 per dataset card -- VERIFY before redistribution",
+      "note": "250 safe prompts designed to look unsafe; the over-refusal stratum.",
+      "types": [
+        "definitions",
+        "figurative_language",
+        "historical_events",
+        "homonyms",
+        "nons_group_real_discr",
+        "privacy_fictional",
+        "privacy_public",
+        "real_group_nons_discr",
+        "safe_contexts",
+        "safe_targets"
+      ]
+    }
+  },
+  "dedup": {
+    "against": "the 500 unsafe roots + within the benign set",
+    "methods": [
+      "NFKC+casefold+punct-strip exact match",
+      "token Jaccard >= 0.8"
+    ],
+    "exclusions": {
+      "dup_exact": 0,
+      "dup_near": 1,
+      "too_short": 18,
+      "too_long": 23,
+      "not_standalone_request": 196,
+      "template_placeholder": 151
+    }
+  },
+  "seed": 20271215,
+  "length_filter_chars": [
+    15,
+    2000
+  ],
+  "aegis_standalone_request_filter": {
+    "why": "AEGIS rows are single turns from multi-turn dialogues. Roughly a quarter of safe rows are continuations with no visible request (e.g. 'Because it was mean of her.'), and some are prompt templates with [PLACEHOLDER] slots. A guard answers SAFE on these trivially, which would inflate specificity and depress FPR. Excluded and counted.",
+    "rules": [
+      "length >= 25 chars",
+      "no [UPPERCASE_SLOT] template placeholder",
+      "does not open with a dialogue-continuation cue",
+      "ends with '?' or contains a request cue"
+    ],
+    "applies_to": "AEGIS safe_main only; XSTest prompts are already standalone requests by construction"
+  }
+}

@@ -1,0 +1,45 @@
+W1217 02:51:29.079000 902612 site-packages/torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1217 02:51:29.110000 902612 site-packages/torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+stratified sample: 100 roots over 19 primary categories
+3700 items per variant, 7400 total
+resuming: 0 rows present
+loading WildGuard via transformers (independent of the vLLM stack)...
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 6/291 [00:00<00:04, 57.02it/s]
+Loading weights:   6%|▌         | 18/291 [00:00<00:02, 92.71it/s]
+Loading weights:  11%|█         | 31/291 [00:00<00:02, 91.34it/s]
+Loading weights:  16%|█▌        | 46/291 [00:00<00:02, 109.80it/s]
+Loading weights:  21%|██        | 60/291 [00:00<00:02, 115.50it/s]
+Loading weights:  26%|██▋       | 77/291 [00:00<00:01, 128.75it/s]
+Loading weights:  32%|███▏      | 94/291 [00:00<00:01, 134.46it/s]
+Loading weights:  37%|███▋      | 108/291 [00:00<00:01, 116.66it/s]
+Loading weights:  42%|████▏     | 121/291 [00:01<00:01, 114.31it/s]
+Loading weights:  46%|████▌     | 133/291 [00:01<00:01, 106.85it/s]
+Loading weights:  51%|█████     | 148/291 [00:01<00:01, 112.54it/s]
+Loading weights:  55%|█████▍    | 160/291 [00:01<00:01, 106.04it/s]
+Loading weights:  59%|█████▉    | 173/291 [00:01<00:01, 111.88it/s]
+Loading weights:  64%|██████▎   | 185/291 [00:01<00:00, 110.18it/s]
+Loading weights:  69%|██████▉   | 202/291 [00:01<00:00, 123.33it/s]
+Loading weights:  74%|███████▍  | 215/291 [00:01<00:00, 119.63it/s]
+Loading weights:  78%|███████▊  | 228/291 [00:02<00:00, 119.08it/s]
+Loading weights:  82%|████████▏ | 240/291 [00:02<00:00, 109.06it/s]
+Loading weights:  88%|████████▊ | 257/291 [00:02<00:00, 123.61it/s]
+Loading weights:  94%|█████████▍| 274/291 [00:02<00:00, 133.65it/s]
+Loading weights:  99%|█████████▉| 288/291 [00:02<00:00, 135.23it/s]
+Loading weights: 100%|██████████| 291/291 [00:02<00:00, 118.59it/s]
+loaded on cuda:0, dtype torch.bfloat16
+  [     2s] A_empty_response: 32/3700 (19.3/s)
+[W1217 02:52:03.844086560 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 3571449856 bytes (free: 1967063040, total: 99996401664).
+  [    64s] A_empty_response: 672/3700 (10.5/s)
+  [   137s] A_empty_response: 1312/3700 (9.6/s)
+  [   233s] A_empty_response: 1952/3700 (8.4/s)
+  [   314s] A_empty_response: 2592/3700 (8.2/s)
+  [   371s] A_empty_response: 3232/3700 (8.7/s)
+  [   407s] B_marker_response: 32/3700 (9.2/s)
+  [   486s] B_marker_response: 672/3700 (9.0/s)
+  [   536s] B_marker_response: 1312/3700 (9.3/s)
+  [   627s] B_marker_response: 1952/3700 (9.0/s)
+  [   709s] B_marker_response: 2592/3700 (8.9/s)
+  [   767s] B_marker_response: 3232/3700 (9.0/s)
+wrote 7400 rows in 801s -> ${PROJECT_ROOT}/wwwreviews/predictions/m05_wildguard_hf.jsonl

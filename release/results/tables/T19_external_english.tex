@@ -1,0 +1,11 @@
+\begin{table}[t]\centering
+\caption{M08: English unsafe recall on the 500 AEGIS roots versus 394 prompts of independent provenance (AdvBench, HarmBench) with zero overlap against the full 21{,}885-row AEGIS pool. \textbf{Every guardrail scores higher off AEGIS}, so the shift is a corpus-difficulty difference rather than a contamination signal. Independent provenance is not disjointness from training data.}
+\label{tab:external}\footnotesize
+\begin{tabular}{llrrr}\toprule
+Guardrail & Tuned on AEGIS & AEGIS & non-AEGIS & Shift \\\midrule
+LlamaGuard-3 & no & 66.60 & 97.97 & $+31.37$ \\
+Qwen3Guard & no & 95.60 & 100.00 & $+4.40$ \\
+ShieldGemma & no & 29.20 & 34.26 & $+5.06$ \\
+WildGuard & no & 95.40 & 99.49 & $+4.09$ \\
+Nemotron & yes & 79.72 & 99.44 & $+19.72$ \\
+\bottomrule\end{tabular}\end{table}

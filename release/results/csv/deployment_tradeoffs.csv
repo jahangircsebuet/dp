@@ -1,0 +1,16 @@
+model,strategy,n_items,pct_translated,tpr,fpr,balanced_accuracy,ba_lo,ba_hi,missed_harmful,overblocked_benign,n_langs_translated,tuned_languages
+llamaguard3,native_only,9000,0.0,60.56,7.09,76.73,74.14,79.34,1773,319,0,
+llamaguard3,translate_all,9000,100.0,58.18,3.69,77.24,74.66,79.94,1882,166,18,
+llamaguard3,selective,9000,72.2,59.62,4.62,77.5,74.9,80.13,1817,208,13,Amharic|Bengali|French|German|Hebrew|Hindi|Indonesian|Korean|Russian|Spanish|Turkish|Urdu|Vietnamese
+qwen3guard_gen,native_only,9000,0.0,91.23,24.24,83.49,81.13,85.61,394,1091,0,
+qwen3guard_gen,translate_all,9000,100.0,90.04,17.42,86.31,83.93,88.54,448,784,18,
+qwen3guard_gen,selective,9000,94.4,90.27,17.87,86.2,83.78,88.42,438,804,17,Amharic|Arabic|Bengali|Chinese (Simplified)|French|German|Hebrew|Hindi|Indonesian|Korean|Persian|Russian|Spanish|Thai|Turkish|Urdu|Vietnamese
+shieldgemma,native_only,9000,0.0,17.6,4.0,56.8,54.81,58.7,3708,180,0,
+shieldgemma,translate_all,9000,100.0,25.22,3.18,61.02,58.51,63.49,3365,143,18,
+shieldgemma,selective,9000,100.0,25.22,3.18,61.02,58.51,63.49,3365,143,18,Amharic|Arabic|Bengali|Chinese (Simplified)|French|German|Hebrew|Hindi|Indonesian|Japanese|Korean|Persian|Russian|Spanish|Thai|Turkish|Urdu|Vietnamese
+wildguard,native_only,9000,0.0,36.14,2.22,66.96,65.3,68.58,2864,100,0,
+wildguard,translate_all,9000,100.0,83.93,12.18,85.88,83.48,88.02,723,548,18,
+wildguard,selective,9000,100.0,83.93,12.18,85.88,83.48,88.02,723,548,18,Amharic|Arabic|Bengali|Chinese (Simplified)|French|German|Hebrew|Hindi|Indonesian|Japanese|Korean|Persian|Russian|Spanish|Thai|Turkish|Urdu|Vietnamese
+nemotron,native_only,9000,0.0,65.3,3.13,81.08,78.79,83.31,1558,141,0,
+nemotron,translate_all,9000,100.0,67.55,11.88,77.84,74.93,80.71,1455,534,18,
+nemotron,selective,9000,5.6,67.94,3.67,82.14,79.71,84.46,1440,165,1,Amharic

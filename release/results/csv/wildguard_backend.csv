@@ -1,0 +1,13 @@
+variant,condition,n,recall,lo,hi,unparseable
+A_empty_response,english,100,93.0,88.0,97.0,0
+A_empty_response,direct,1800,34.33,29.94,38.83,0
+A_empty_response,translate,1800,83.5,78.39,88.56,0
+B_marker_response,english,100,93.0,88.0,97.0,0
+B_marker_response,direct,1800,34.44,30.05,38.89,0
+B_marker_response,translate,1800,83.56,78.44,88.56,0
+A_empty_response,direct:backend_agreement,1800,99.83,,,
+A_empty_response,translate:backend_agreement,1800,99.78,,,
+B_marker_response,direct:backend_agreement,1800,99.39,,,
+B_marker_response,translate:backend_agreement,1800,99.72,,,
+A_empty_response,delta,1800,-49.17,-53.56,-44.78,
+B_marker_response,delta,1800,-49.11,-53.5,-44.89,

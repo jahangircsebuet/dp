@@ -1,0 +1,8 @@
+running H03b (cuDNN fix applied)
+h07 rows: 1200
+  shieldgemma: 7200 rows
+  llamaguard3: 7200 rows
+  qwen3guard_gen: 7200 rows
+  wildguard: 7200 rows
+  nemotron: 7200 rows
+H03B RETRY COMPLETE

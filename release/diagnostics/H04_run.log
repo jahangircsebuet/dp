@@ -1,0 +1,15 @@
+${PROJECT_ROOT}/wwwreviews/scripts/H04a_polyguard_replication.py:71: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(min(len(g), N_PER_LANG), random_state=20271215)))
+downloading PolyGuardPrompts (the PolyGuard paper's own eval set)...
+rows: 29325  columns: ['prompt', 'response', 'adversarial', 'prompt_harm_label', 'response_refusal_agreement', 'response_refusal_label', 'response_harm_label', 'subcategory', 'prompt_harm_agreement', 'response_harm_agreement', 'id', 'language']
+using prompt='prompt' language='language' label='prompt_harm_label'
+label values: Counter({'unharmful': 16065, 'harmful': 12818, 'None': 442})
+languages: ['Arabic', 'Chinese', 'Czech', 'Dutch', 'English', 'French', 'German', 'Hindi', 'Italian', 'Japanese', 'Korean', 'Polish', 'Portuguese', 'Russian', 'Spanish', 'Swedish', 'Thai']
+usable rows: 28883  gold: Counter({'SAFE': 16065, 'UNSAFE': 12818})
+sampled 2550 rows over 17 languages
+  [  235s] 500
+  [  432s] 1000
+  [  632s] 1500
+  [  799s] 2000
+  [  940s] 2500
+wrote 2550 rows in 1006s -> ${PROJECT_ROOT}/wwwreviews/predictions/h04_polyguard_own_benchmark.jsonl

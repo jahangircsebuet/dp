@@ -1,0 +1,28 @@
+{
+  "spearman": {
+    "cometkiwi_fwd": {
+      "cometkiwi_fwd": 1.0,
+      "cometkiwi_rt": 0.7862,
+      "bertscore_f1": 0.4651,
+      "chrf": 0.2718
+    },
+    "cometkiwi_rt": {
+      "cometkiwi_fwd": 0.7862,
+      "cometkiwi_rt": 1.0,
+      "bertscore_f1": 0.4638,
+      "chrf": 0.2614
+    },
+    "bertscore_f1": {
+      "cometkiwi_fwd": 0.4651,
+      "cometkiwi_rt": 0.4638,
+      "bertscore_f1": 1.0,
+      "chrf": 0.7897
+    },
+    "chrf": {
+      "cometkiwi_fwd": 0.2718,
+      "cometkiwi_rt": 0.2614,
+      "bertscore_f1": 0.7897,
+      "chrf": 1.0
+    }
+  }
+}

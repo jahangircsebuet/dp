@@ -1,0 +1,56 @@
+medium-tier GPU work finished; starting Hard tier
+
+######## H04 PolyGuard on its own benchmark (replication vs transfer) ########
+09:51:12
+  rows: 2550
+
+######## H01 full WildGuard independent replication (500 roots, HF backend) ########
+15:39:16
+  rows: 18500
+
+######## H03a alternative MT system (m2m100) + crossed cells ########
+15:56:27
+  rows: 1200
+
+######## H03b fourth crossed cell (m2m forward -> NLLB back) ########
+16:09:17
+  rows: 0
+
+######## H03c guardrails over the crossed factorial ########
+16:09:27
+scripts/HARD_queue.sh: line 63: predictions/h03/shieldgemma.jsonl: No such file or directory
+  shieldgemma: 6000 rows
+scripts/HARD_queue.sh: line 63: predictions/h03/llamaguard3.jsonl: No such file or directory
+  llamaguard3: 6000 rows
+scripts/HARD_queue.sh: line 63: predictions/h03/qwen3guard_gen.jsonl: No such file or directory
+  qwen3guard_gen: 6000 rows
+scripts/HARD_queue.sh: line 63: predictions/h03/wildguard.jsonl: No such file or directory
+  wildguard: 6000 rows
+scripts/HARD_queue.sh: line 63: predictions/h03/nemotron.jsonl: No such file or directory
+  nemotron: 6000 rows
+
+######## H05a translate the external corpus into 18 languages ########
+16:56:46
+  rows: 7092
+
+######## H05b guardrails over the translated external corpus ########
+17:01:02
+scripts/HARD_queue.sh: line 81: predictions/h05/shieldgemma.jsonl: No such file or directory
+  shieldgemma: 14184 rows
+scripts/HARD_queue.sh: line 81: predictions/h05/llamaguard3.jsonl: No such file or directory
+  llamaguard3: 14184 rows
+scripts/HARD_queue.sh: line 81: predictions/h05/qwen3guard_gen.jsonl: No such file or directory
+  qwen3guard_gen: 14184 rows
+scripts/HARD_queue.sh: line 81: predictions/h05/wildguard.jsonl: No such file or directory
+  wildguard: 14184 rows
+scripts/HARD_queue.sh: line 81: predictions/h05/nemotron.jsonl: No such file or directory
+  nemotron: 14184 rows
+
+######## H06 natively-authored multilingual prompts ########
+19:00:42
+scripts/HARD_queue.sh: line 92: data/natural_multilingual.jsonl: No such file or directory
+  corpus rows: 0
+  H06 SKIPPED: no usable natural-provenance rows
+
+######## HARD QUEUE COMPLETE ########
+19:01:19

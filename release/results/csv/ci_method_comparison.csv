@@ -1,0 +1,6 @@
+guardrail,point,row_lo,row_hi,row_width,clustered_lo,clustered_hi,clustered_width,width_ratio
+llamaguard3,58.56,57.6,59.59,1.99,55.11,62.04,6.93,3.479
+qwen3guard_gen,61.39,60.4,62.41,2.01,58.27,64.72,6.45,3.205
+shieldgemma,18.34,17.56,19.16,1.6,15.69,21.0,5.31,3.318
+wildguard,35.79,34.77,36.78,2.0,33.59,38.01,4.42,2.207
+nemotron,65.51,64.52,66.47,1.95,62.57,68.44,5.86,3.009

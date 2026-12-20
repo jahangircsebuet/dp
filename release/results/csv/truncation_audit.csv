@@ -1,0 +1,5 @@
+model,context_limit,n_over,pct_over,n_roots_affected,max_tokens,direct_recall_all,direct_recall_excl,direct_shift_pp,delta_all,delta_excl,delta_shift_pp
+llamaguard3,8192,8,0.089,4,15833,58.56,58.56,0.0,1.58,1.58,0.0
+qwen3guard_gen,32768,0,0.0,0,11079,91.12,91.12,0.0,0.9,0.9,0.0
+shieldgemma,8192,0,0.0,0,6683,18.34,18.34,0.0,-7.86,-7.86,0.0
+wildguard,32768,0,0.0,0,14955,35.79,35.79,0.0,-49.08,-49.08,0.0

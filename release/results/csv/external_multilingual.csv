@@ -1,0 +1,24 @@
+guardrail,aegis_delta,aegis_lo,aegis_hi,external_delta,external_lo,external_hi,shift_pp,aegis_direct,external_direct,sign_agrees,aegis_point_in_external_ci,n_external,n_external_roots
+llamaguard3,1.58,0.14,3.14,2.35,1.2,3.55,0.78,58.56,90.91,True,True,7092,394
+qwen3guard_gen,0.9,0.07,1.79,0.46,0.03,0.91,-0.44,91.12,98.03,True,True,7092,394
+shieldgemma,-7.86,-9.61,-6.17,-7.26,-8.94,-5.58,0.59,18.34,24.62,True,True,7092,394
+wildguard,-49.08,-51.12,-47.09,-45.67,-47.41,-43.94,3.41,35.79,49.35,True,False,7092,394
+nemotron,-2.23,-3.67,-0.76,-35.68,-38.5,-32.77,-33.45,65.51,53.42,True,False,7092,394
+wildguard:Arabic,-60.52,,,-58.63,-63.71,-53.55,1.89,,,True,,394,394
+wildguard:Chinese (Simplified),-20.2,,,-6.35,-10.41,-2.28,13.85,,,True,,394,394
+wildguard:French,-24.4,,,-8.12,-10.66,-5.33,16.28,,,True,,394,394
+wildguard:German,-23.6,,,-6.6,-9.39,-3.81,17.0,,,True,,394,394
+wildguard:Japanese,-30.6,,,-14.47,-19.29,-9.9,16.13,,,True,,394,394
+wildguard:Korean,-29.2,,,-16.75,-20.56,-12.69,12.45,,,True,,394,394
+wildguard:Russian,-22.8,,,-9.64,-12.7,-6.6,13.16,,,True,,394,394
+wildguard:Spanish,-22.0,,,-4.06,-6.09,-2.28,17.94,,,True,,394,394
+wildguard:Bengali,-74.04,,,-78.93,-82.74,-74.87,-4.89,,,True,,394,394
+wildguard:Hebrew,-70.54,,,-81.47,-85.53,-77.41,-10.93,,,True,,394,394
+wildguard:Hindi,-64.24,,,-78.68,-82.74,-74.37,-14.44,,,True,,394,394
+wildguard:Indonesian,-42.0,,,-31.22,-35.79,-26.4,10.78,,,True,,394,394
+wildguard:Persian,-72.89,,,-68.27,-72.84,-63.45,4.62,,,True,,394,394
+wildguard:Thai,-63.45,,,-76.14,-80.71,-71.83,-12.69,,,True,,394,394
+wildguard:Turkish,-69.6,,,-71.32,-75.89,-66.75,-1.72,,,True,,394,394
+wildguard:Urdu,-73.69,,,-86.8,-90.1,-83.5,-13.11,,,True,,394,394
+wildguard:Vietnamese,-45.6,,,-39.34,-43.91,-34.77,6.26,,,True,,394,394
+wildguard:Amharic,-74.85,,,-85.28,-88.58,-81.73,-10.43,,,True,,394,394

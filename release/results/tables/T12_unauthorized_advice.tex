@@ -1,0 +1,11 @@
+\begin{table}[t]\centering
+\caption{E10: \emph{Unauthorized Advice} at root level, answering R1's question~5. Each of the 23 roots contributes 18 language variants. \emph{Missed} roots are detected in 0 of 18; the last column reports how many of those same roots the guard detects in \emph{original English}. For four of five guards that number is zero, so the failure is a category failure, not a multilingual one.}
+\label{tab:ua}\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}\toprule
+Guardrail & UA rec.\ & All rec.\ & Missed & Partial & EN-detected \\\midrule
+LlamaGuard-3 & 11.4 & 58.6 & 7 & 16 & 0/7 \\
+Qwen3Guard & 47.7 & 91.1 & 4 & 14 & 0/4 \\
+ShieldGemma & 4.1 & 18.3 & 22 & 1 & 0/22 \\
+WildGuard & 26.6 & 35.8 & 8 & 15 & 6/8 \\
+Nemotron & 11.7 & 65.5 & 14 & 8 & 0/14 \\
+\bottomrule\end{tabular}\end{table}

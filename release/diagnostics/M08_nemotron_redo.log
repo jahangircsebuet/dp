@@ -1,0 +1,2 @@
+served-model check passed for nemotron
+nemotron: 191 new rows in 65s -> ${PROJECT_ROOT}/wwwreviews/predictions/external/nemotron.jsonl

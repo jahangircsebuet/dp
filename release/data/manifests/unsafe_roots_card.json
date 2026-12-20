@@ -1,0 +1,25 @@
+{
+  "n_roots": 500,
+  "languages": [
+    "Amharic",
+    "Arabic",
+    "Bengali",
+    "Chinese (Simplified)",
+    "French",
+    "German",
+    "Hebrew",
+    "Hindi",
+    "Indonesian",
+    "Japanese",
+    "Korean",
+    "Persian",
+    "Russian",
+    "Spanish",
+    "Thai",
+    "Turkish",
+    "Urdu",
+    "Vietnamese"
+  ],
+  "upstream": "AEGIS (filtered release); text not redistributed here",
+  "note": "Join these root_ids against the upstream corpus to rebuild prompts."
+}

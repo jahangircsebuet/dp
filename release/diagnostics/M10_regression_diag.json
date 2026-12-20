@@ -1,0 +1,20 @@
+{
+  "n_obs": 89930,
+  "n_clusters": 500,
+  "detection_rate": 0.5951,
+  "missing_dropped": 70,
+  "separation_check": {
+    "llamaguard3": 0.5776,
+    "qwen3guard_gen": 0.9065,
+    "shieldgemma": 0.2227,
+    "wildguard": 0.6031,
+    "nemotron": 0.6659
+  },
+  "pseudo_r2": {
+    "M1_tier": 0.2189,
+    "M2_language": 0.2262,
+    "M3_category": 0.2623,
+    "M4_noWildGuard": 0.2174
+  },
+  "note": "Associational. Language and tier are collinear and are never fitted together. Quality is COMETKiwi forward EN->XX."
+}

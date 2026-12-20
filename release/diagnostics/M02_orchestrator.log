@@ -1,0 +1,5 @@
+== shieldgemma already complete (18500 rows), skipping
+scripts/M02_run_all.sh: line 13: predictions/benign/llamaguard3.jsonl: No such file or directory
+== llamaguard3: serving meta-llama/Llama-Guard-3-8B (gmu 0.30)
+== llamaguard3: 18500 rows
+scripts/M02_run_all.sh: line 26: tag: unbound variable

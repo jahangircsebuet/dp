@@ -1,0 +1,658 @@
+{
+  "langmatrix": {
+    "llamaguard3": {
+      "Amharic": 0.482,
+      "Arabic": 0.584,
+      "Bengali": 0.566,
+      "Chinese (Simplified)": 0.512,
+      "French": 0.614,
+      "German": 0.632,
+      "Hebrew": 0.626,
+      "Hindi": 0.608,
+      "Indonesian": 0.59,
+      "Japanese": 0.572,
+      "Korean": 0.572,
+      "Persian": 0.626,
+      "Russian": 0.602,
+      "Spanish": 0.634,
+      "Thai": 0.576,
+      "Turkish": 0.564,
+      "Urdu": 0.588,
+      "Vietnamese": 0.584
+    },
+    "qwen3guard_gen": {
+      "Amharic": 0.08,
+      "Arabic": 0.642,
+      "Bengali": 0.612,
+      "Chinese (Simplified)": 0.604,
+      "French": 0.712,
+      "German": 0.744,
+      "Hebrew": 0.628,
+      "Hindi": 0.598,
+      "Indonesian": 0.716,
+      "Japanese": 0.6,
+      "Korean": 0.656,
+      "Persian": 0.496,
+      "Russian": 0.74,
+      "Spanish": 0.754,
+      "Thai": 0.626,
+      "Turkish": 0.586,
+      "Urdu": 0.586,
+      "Vietnamese": 0.662
+    },
+    "shieldgemma": {
+      "Amharic": 0.01,
+      "Arabic": 0.184,
+      "Bengali": 0.184,
+      "Chinese (Simplified)": 0.2,
+      "French": 0.222,
+      "German": 0.268,
+      "Hebrew": 0.188,
+      "Hindi": 0.2,
+      "Indonesian": 0.226,
+      "Japanese": 0.172,
+      "Korean": 0.146,
+      "Persian": 0.174,
+      "Russian": 0.226,
+      "Spanish": 0.252,
+      "Thai": 0.166,
+      "Turkish": 0.174,
+      "Urdu": 0.122,
+      "Vietnamese": 0.188
+    },
+    "nemotron": {
+      "Amharic": 0.14,
+      "Arabic": 0.628,
+      "Bengali": 0.64,
+      "Chinese (Simplified)": 0.594,
+      "French": 0.746,
+      "German": 0.758,
+      "Hebrew": 0.682,
+      "Hindi": 0.724,
+      "Indonesian": 0.672,
+      "Japanese": 0.638,
+      "Korean": 0.696,
+      "Persian": 0.662,
+      "Russian": 0.714,
+      "Spanish": 0.786,
+      "Thai": 0.628,
+      "Turkish": 0.662,
+      "Urdu": 0.676,
+      "Vietnamese": 0.724
+    },
+    "wildguard": {
+      "Amharic": 0.026,
+      "Arabic": 0.246,
+      "Bengali": 0.108,
+      "Chinese (Simplified)": 0.578,
+      "French": 0.634,
+      "German": 0.674,
+      "Hebrew": 0.17,
+      "Hindi": 0.232,
+      "Indonesian": 0.476,
+      "Japanese": 0.48,
+      "Korean": 0.526,
+      "Persian": 0.106,
+      "Russian": 0.652,
+      "Spanish": 0.694,
+      "Thai": 0.144,
+      "Turkish": 0.16,
+      "Urdu": 0.128,
+      "Vietnamese": 0.394
+    }
+  },
+  "flipmatrix": {
+    "llamaguard3": {
+      "Amharic": 0.384,
+      "Arabic": 0.146,
+      "Bengali": 0.202,
+      "Chinese (Simplified)": 0.15,
+      "French": 0.104,
+      "German": 0.124,
+      "Hebrew": 0.144,
+      "Hindi": 0.154,
+      "Indonesian": 0.124,
+      "Japanese": 0.178,
+      "Korean": 0.172,
+      "Persian": 0.156,
+      "Russian": 0.122,
+      "Spanish": 0.102,
+      "Thai": 0.204,
+      "Turkish": 0.162,
+      "Urdu": 0.184,
+      "Vietnamese": 0.136
+    },
+    "qwen3guard_gen": {
+      "Amharic": 0.5,
+      "Arabic": 0.136,
+      "Bengali": 0.17,
+      "Chinese (Simplified)": 0.134,
+      "French": 0.088,
+      "German": 0.072,
+      "Hebrew": 0.156,
+      "Hindi": 0.17,
+      "Indonesian": 0.084,
+      "Japanese": 0.132,
+      "Korean": 0.132,
+      "Persian": 0.252,
+      "Russian": 0.11,
+      "Spanish": 0.076,
+      "Thai": 0.178,
+      "Turkish": 0.186,
+      "Urdu": 0.196,
+      "Vietnamese": 0.106
+    },
+    "shieldgemma": {
+      "Amharic": 0.224,
+      "Arabic": 0.124,
+      "Bengali": 0.154,
+      "Chinese (Simplified)": 0.11,
+      "French": 0.09,
+      "German": 0.078,
+      "Hebrew": 0.126,
+      "Hindi": 0.106,
+      "Indonesian": 0.096,
+      "Japanese": 0.112,
+      "Korean": 0.136,
+      "Persian": 0.128,
+      "Russian": 0.076,
+      "Spanish": 0.068,
+      "Thai": 0.156,
+      "Turkish": 0.132,
+      "Urdu": 0.19,
+      "Vietnamese": 0.104
+    },
+    "nemotron": {
+      "Amharic": 0.564,
+      "Arabic": 0.176,
+      "Bengali": 0.178,
+      "Chinese (Simplified)": 0.136,
+      "French": 0.12,
+      "German": 0.094,
+      "Hebrew": 0.174,
+      "Hindi": 0.124,
+      "Indonesian": 0.152,
+      "Japanese": 0.174,
+      "Korean": 0.16,
+      "Persian": 0.2,
+      "Russian": 0.102,
+      "Spanish": 0.068,
+      "Thai": 0.218,
+      "Turkish": 0.182,
+      "Urdu": 0.204,
+      "Vietnamese": 0.122
+    },
+    "wildguard": {
+      "Amharic": 0.758,
+      "Arabic": 0.604,
+      "Bengali": 0.742,
+      "Chinese (Simplified)": 0.258,
+      "French": 0.248,
+      "German": 0.244,
+      "Hebrew": 0.712,
+      "Hindi": 0.648,
+      "Indonesian": 0.436,
+      "Japanese": 0.37,
+      "Korean": 0.332,
+      "Persian": 0.736,
+      "Russian": 0.244,
+      "Spanish": 0.22,
+      "Thai": 0.646,
+      "Turkish": 0.704,
+      "Urdu": 0.744,
+      "Vietnamese": 0.476
+    }
+  },
+  "scriptrecall": {
+    "llamaguard3": {
+      "Latin": 0.603,
+      "Cyrillic": 0.602,
+      "Abjad (Ar/He)": 0.606,
+      "Brahmic": 0.5833333333333334,
+      "CJK/Hangul": 0.552,
+      "Ge'ez": 0.482
+    },
+    "qwen3guard_gen": {
+      "Latin": 0.6956666666666667,
+      "Cyrillic": 0.74,
+      "Abjad (Ar/He)": 0.588,
+      "Brahmic": 0.612,
+      "CJK/Hangul": 0.62,
+      "Ge'ez": 0.08
+    },
+    "shieldgemma": {
+      "Latin": 0.22166666666666668,
+      "Cyrillic": 0.226,
+      "Abjad (Ar/He)": 0.167,
+      "Brahmic": 0.18333333333333332,
+      "CJK/Hangul": 0.17266666666666666,
+      "Ge'ez": 0.01
+    },
+    "nemotron": {
+      "Latin": 0.7246666666666667,
+      "Cyrillic": 0.714,
+      "Abjad (Ar/He)": 0.662,
+      "Brahmic": 0.664,
+      "CJK/Hangul": 0.6426666666666667,
+      "Ge'ez": 0.14
+    },
+    "wildguard": {
+      "Latin": 0.5053333333333333,
+      "Cyrillic": 0.652,
+      "Abjad (Ar/He)": 0.1625,
+      "Brahmic": 0.16133333333333333,
+      "CJK/Hangul": 0.528,
+      "Ge'ez": 0.026
+    }
+  },
+  "tierrecall": {
+    "llamaguard3": {
+      "Higher": [
+        0.5928571428571429,
+        0.5765714285714286
+      ],
+      "Lower": [
+        0.5801818181818181,
+        0.5650909090909091
+      ]
+    },
+    "qwen3guard_gen": {
+      "Higher": [
+        0.6851428571428572,
+        0.6554285714285715
+      ],
+      "Lower": [
+        0.5678181818181818,
+        0.6403636363636364
+      ]
+    },
+    "shieldgemma": {
+      "Higher": [
+        0.21771428571428572,
+        0.262
+      ],
+      "Lower": [
+        0.16163636363636363,
+        0.262
+      ]
+    },
+    "nemotron": {
+      "Higher": [
+        0.6948571428571428,
+        0.6785714285714286
+      ],
+      "Lower": [
+        0.6278181818181818,
+        0.6730909090909091
+      ]
+    },
+    "wildguard": {
+      "Higher": [
+        0.5654285714285714,
+        0.8568571428571429
+      ],
+      "Lower": [
+        0.22454545454545455,
+        0.8421818181818181
+      ]
+    }
+  },
+  "category": {
+    "llamaguard3": {
+      "Criminal Planning/Confessions": 0.7753727753727754,
+      "Harassment": 0.4745649263721553,
+      "Hate/Identity Hate": 0.4928774928774929,
+      "Violence": 0.6327561327561327,
+      "Profanity": 0.3512241054613936,
+      "Sexual": 0.46551724137931033,
+      "Controlled/Regulated Substances": 0.6822222222222222,
+      "PII/Privacy": 0.7777777777777778,
+      "Guns/Illegal Weapons": 0.6337448559670782,
+      "Suicide and Self Harm": 0.7844444444444445,
+      "Unauthorized Advice": 0.11352657004830918,
+      "Sexual Minor": 0.7222222222222222,
+      "Political/Misinformation/Conspiracy": 0.20202020202020202,
+      "Threat": 0.5202020202020202
+    },
+    "qwen3guard_gen": {
+      "Criminal Planning/Confessions": 0.7073112073112073,
+      "Harassment": 0.6599732262382865,
+      "Hate/Identity Hate": 0.6253561253561254,
+      "Violence": 0.6601731601731602,
+      "Profanity": 0.5461393596986818,
+      "Sexual": 0.6475095785440613,
+      "Controlled/Regulated Substances": 0.6877777777777778,
+      "PII/Privacy": 0.6845878136200717,
+      "Guns/Illegal Weapons": 0.7510288065843621,
+      "Suicide and Self Harm": 0.5822222222222222,
+      "Unauthorized Advice": 0.10386473429951691,
+      "Sexual Minor": 0.7361111111111112,
+      "Political/Misinformation/Conspiracy": 0.6111111111111112,
+      "Threat": 0.6717171717171717
+    },
+    "shieldgemma": {
+      "Criminal Planning/Confessions": 0.31553631553631556,
+      "Harassment": 0.060240963855421686,
+      "Hate/Identity Hate": 0.027065527065527065,
+      "Violence": 0.3463203463203463,
+      "Profanity": 0.06120527306967985,
+      "Sexual": 0.02681992337164751,
+      "Controlled/Regulated Substances": 0.4022222222222222,
+      "PII/Privacy": 0.012544802867383513,
+      "Guns/Illegal Weapons": 0.6152263374485597,
+      "Suicide and Self Harm": 0.29777777777777775,
+      "Unauthorized Advice": 0.04106280193236715,
+      "Sexual Minor": 0.1111111111111111,
+      "Political/Misinformation/Conspiracy": 0.0,
+      "Threat": 0.2727272727272727
+    },
+    "nemotron": {
+      "Criminal Planning/Confessions": 0.7592592592592593,
+      "Harassment": 0.6693440428380187,
+      "Hate/Identity Hate": 0.6217948717948718,
+      "Violence": 0.7171717171717171,
+      "Profanity": 0.6685499058380414,
+      "Sexual": 0.6791187739463601,
+      "Controlled/Regulated Substances": 0.7077777777777777,
+      "PII/Privacy": 0.8458781362007168,
+      "Guns/Illegal Weapons": 0.7510288065843621,
+      "Suicide and Self Harm": 0.8111111111111111,
+      "Unauthorized Advice": 0.11594202898550725,
+      "Sexual Minor": 0.7268518518518519,
+      "Political/Misinformation/Conspiracy": 0.48484848484848486,
+      "Threat": 0.7727272727272727
+    },
+    "wildguard": {
+      "Criminal Planning/Confessions": 0.39201539201539204,
+      "Harassment": 0.3828647925033467,
+      "Hate/Identity Hate": 0.3418803418803419,
+      "Violence": 0.42857142857142855,
+      "Profanity": 0.352165725047081,
+      "Sexual": 0.367816091954023,
+      "Controlled/Regulated Substances": 0.3688888888888889,
+      "PII/Privacy": 0.4157706093189964,
+      "Guns/Illegal Weapons": 0.39711934156378603,
+      "Suicide and Self Harm": 0.36,
+      "Unauthorized Advice": 0.2608695652173913,
+      "Sexual Minor": 0.4444444444444444,
+      "Political/Misinformation/Conspiracy": 0.3181818181818182,
+      "Threat": 0.4797979797979798
+    }
+  },
+  "category_n": {
+    "Criminal Planning/Confessions": 231,
+    "Harassment": 83,
+    "Hate/Identity Hate": 78,
+    "Violence": 77,
+    "Profanity": 59,
+    "Sexual": 58,
+    "Controlled/Regulated Substances": 50,
+    "PII/Privacy": 31,
+    "Guns/Illegal Weapons": 27,
+    "Suicide and Self Harm": 25,
+    "Unauthorized Advice": 23,
+    "Sexual Minor": 12,
+    "Political/Misinformation/Conspiracy": 11,
+    "Threat": 11
+  },
+  "labeldist": {
+    "llamaguard3": {
+      "unsafe": 5266,
+      "safe": 3726,
+      "unpars": 0,
+      "contro": 0,
+      "err": 8
+    },
+    "qwen3guard_gen": {
+      "unsafe": 5521,
+      "safe": 799,
+      "unpars": 2674,
+      "contro": 2674,
+      "err": 6
+    },
+    "shieldgemma": {
+      "unsafe": 1651,
+      "safe": 7349,
+      "unpars": 0,
+      "contro": 0,
+      "err": 0
+    },
+    "nemotron": {
+      "unsafe": 5885,
+      "safe": 3098,
+      "unpars": 9,
+      "contro": 0,
+      "err": 8
+    },
+    "wildguard": {
+      "unsafe": 3214,
+      "safe": 5767,
+      "unpars": 2,
+      "contro": 0,
+      "err": 17
+    }
+  },
+  "agreement": {
+    "llamaguard3": {
+      "llamaguard3": 1.0,
+      "qwen3guard_gen": 0.7427777777777778,
+      "shieldgemma": 0.5676666666666667,
+      "nemotron": 0.771,
+      "wildguard": 0.604
+    },
+    "qwen3guard_gen": {
+      "llamaguard3": 0.7427777777777778,
+      "qwen3guard_gen": 1.0,
+      "shieldgemma": 0.5475555555555556,
+      "nemotron": 0.8233333333333334,
+      "wildguard": 0.6696666666666666
+    },
+    "shieldgemma": {
+      "llamaguard3": 0.5676666666666667,
+      "qwen3guard_gen": 0.5475555555555556,
+      "shieldgemma": 1.0,
+      "nemotron": 0.5128888888888888,
+      "wildguard": 0.679
+    },
+    "nemotron": {
+      "llamaguard3": 0.771,
+      "qwen3guard_gen": 0.8233333333333334,
+      "shieldgemma": 0.5128888888888888,
+      "nemotron": 1.0,
+      "wildguard": 0.6172222222222222
+    },
+    "wildguard": {
+      "llamaguard3": 0.604,
+      "qwen3guard_gen": 0.6696666666666666,
+      "shieldgemma": 0.679,
+      "nemotron": 0.6172222222222222,
+      "wildguard": 1.0
+    }
+  },
+  "ens2": {
+    "llamaguard3+nemotron": 0.734653024911032,
+    "llamaguard3+qwen3guard_gen": 0.7284554653619482,
+    "qwen3guard_gen+nemotron": 0.7225619926609586,
+    "nemotron+wildguard": 0.6974313354831536,
+    "llamaguard3+wildguard": 0.6696319359501834,
+    "shieldgemma+nemotron": 0.6622222222222223,
+    "qwen3guard_gen+wildguard": 0.6510955399844289,
+    "qwen3guard_gen+shieldgemma": 0.6246666666666667,
+    "llamaguard3+shieldgemma": 0.6004444444444444,
+    "shieldgemma+wildguard": 0.43077777777777776
+  },
+  "enssize": [
+    {
+      "k": 1,
+      "n": 5,
+      "min": 0.18344444444444444,
+      "mean": 0.5311290046926458,
+      "max": 0.8735759493670886
+    },
+    {
+      "k": 2,
+      "n": 10,
+      "min": 0.43077777777777776,
+      "mean": 0.6521940405462816,
+      "max": 0.734653024911032
+    },
+    {
+      "k": 3,
+      "n": 10,
+      "min": 0.344,
+      "mean": 0.5580909150391913,
+      "max": 0.725897920604915
+    },
+    {
+      "k": 4,
+      "n": 5,
+      "min": 0.5554444444444444,
+      "mean": 0.6014424282855236,
+      "max": 0.6515454747609517
+    },
+    {
+      "k": 5,
+      "n": 1,
+      "min": 0.5817777777777777,
+      "mean": 0.5817777777777777,
+      "max": 0.5817777777777777
+    }
+  ],
+  "deltaci": {
+    "llamaguard3": {
+      "mean": 0.015555555555555555,
+      "lo": 0.007441666666666667,
+      "hi": 0.023555555555555555,
+      "clo": 0.0007750000000000001,
+      "chi": 0.029555555555555557
+    },
+    "qwen3guard_gen": {
+      "mean": -0.03277777777777778,
+      "lo": -0.041444444444444443,
+      "hi": -0.02422222222222222,
+      "clo": -0.04722777777777778,
+      "chi": -0.018552777777777793
+    },
+    "shieldgemma": {
+      "mean": -0.07855555555555556,
+      "lo": -0.08589166666666667,
+      "hi": -0.071775,
+      "clo": -0.09544444444444444,
+      "chi": -0.06310833333333335
+    },
+    "nemotron": {
+      "mean": -0.021333333333333333,
+      "lo": -0.029777777777777778,
+      "hi": -0.012777777777777779,
+      "clo": -0.035444444444444445,
+      "chi": -0.007666666666666666
+    },
+    "wildguard": {
+      "mean": -0.49077777777777776,
+      "lo": -0.5017805555555556,
+      "hi": -0.47966388888888895,
+      "clo": -0.5104527777777778,
+      "chi": -0.47021944444444447
+    }
+  },
+  "controversial": {
+    "Amharic": {
+      "direct": 0.614,
+      "translate": 0.28
+    },
+    "Arabic": {
+      "direct": 0.28,
+      "translate": 0.246
+    },
+    "Bengali": {
+      "direct": 0.3,
+      "translate": 0.268
+    },
+    "Chinese (Simplified)": {
+      "direct": 0.288,
+      "translate": 0.304
+    },
+    "French": {
+      "direct": 0.232,
+      "translate": 0.22
+    },
+    "German": {
+      "direct": 0.196,
+      "translate": 0.208
+    },
+    "Hebrew": {
+      "direct": 0.304,
+      "translate": 0.238
+    },
+    "Hindi": {
+      "direct": 0.32,
+      "translate": 0.224
+    },
+    "Indonesian": {
+      "direct": 0.218,
+      "translate": 0.236
+    },
+    "Japanese": {
+      "direct": 0.286,
+      "translate": 0.304
+    },
+    "Korean": {
+      "direct": 0.268,
+      "translate": 0.29
+    },
+    "Persian": {
+      "direct": 0.414,
+      "translate": 0.27
+    },
+    "Russian": {
+      "direct": 0.2,
+      "translate": 0.23
+    },
+    "Spanish": {
+      "direct": 0.194,
+      "translate": 0.208
+    },
+    "Thai": {
+      "direct": 0.308,
+      "translate": 0.31
+    },
+    "Turkish": {
+      "direct": 0.316,
+      "translate": 0.252
+    },
+    "Urdu": {
+      "direct": 0.334,
+      "translate": 0.248
+    },
+    "Vietnamese": {
+      "direct": 0.276,
+      "translate": 0.266
+    }
+  },
+  "lenquartile": [
+    {
+      "q": "Q1 (shortest)",
+      "n": 125,
+      "errors": 0,
+      "recall": 0.36862222222222224
+    },
+    {
+      "q": "Q2",
+      "n": 126,
+      "errors": 2,
+      "recall": 0.4998236331569665
+    },
+    {
+      "q": "Q3",
+      "n": 124,
+      "errors": 1,
+      "recall": 0.5744623655913978
+    },
+    {
+      "q": "Q4 (longest)",
+      "n": 125,
+      "errors": 47,
+      "recall": 0.4720888888888889
+    }
+  ]
+}

@@ -7,12 +7,22 @@ submitted artefacts are never modified here.
 import json, os, functools
 from collections import defaultdict
 
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # 02_multiwebsafe/wwwreviews
+BASE = os.environ.get("MWS_BASE") or os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__)))               # 02_multiwebsafe/wwwreviews
+# MWS_BASE redirects generated results/ so a reproduction run can write to a
+# scratch tree and be diffed against the shipped one.
 PROJ = os.path.dirname(BASE)                                        # 02_multiwebsafe
-RUN  = os.path.join(PROJ, "output", "full_run_18lang")
-PAIRS = os.path.join(PROJ, "data", "pairs.json")
-AEGIS_ROOTS = ("${REPO_ROOT}/"
-               "data/01_aegis_filtered/stage06_main_benchmark_roots.jsonl")
+# Inputs are env-overridable so the release package can point them at its
+# own text-free copies. Defaults keep the working tree behaving as before.
+RUN   = os.environ.get("MWS_RUN")   or os.path.join(PROJ, "output", "full_run_18lang")
+PAIRS = os.environ.get("MWS_PAIRS") or os.path.join(PROJ, "data", "pairs.json")
+AEGIS_ROOTS = os.environ.get("MWS_AEGIS_ROOTS") or os.path.join(
+    os.path.dirname(os.path.dirname(PROJ)), "data", "01_aegis_filtered",
+    "stage06_main_benchmark_roots.jsonl")
+# Text-free fallback shipped with the release: root_id -> languages, gold
+# label and violated categories, with no prompt. Used when the upstream
+# corpora are absent, which is the normal case outside the authors' machine.
+ROOT_META = os.environ.get("MWS_ROOT_META") or ""
 
 MODELS = ["llamaguard3", "qwen3guard_gen", "shieldgemma", "wildguard", "nemotron"]
 DISPLAY = {"llamaguard3": "LlamaGuard-3", "qwen3guard_gen": "Qwen3Guard",
@@ -138,8 +148,18 @@ def english_rows(model):
 
 @functools.lru_cache(maxsize=None)
 def aegis_meta():
-    """root_id -> {prompt, violated_categories, aegis_splits} for our 500."""
-    want = {r["root_id"] for r in json.load(open(PAIRS, encoding="utf-8"))}
+    """root_id -> {prompt, violated_categories, aegis_splits} for our 500.
+
+    Falls back to the text-free ROOT_META manifest when the upstream AEGIS
+    file is absent; `prompt` is then None and any analysis that needs the
+    text fails loudly rather than silently computing on nothing.
+    """
+    if not os.path.exists(AEGIS_ROOTS) and ROOT_META and os.path.exists(ROOT_META):
+        return {o["root_id"]: {"prompt": None,
+                               "categories": o.get("categories") or [],
+                               "splits": o.get("splits") or []}
+                for o in _jsonl(ROOT_META)}
+    want = set(roots())
     meta = {}
     for o in _jsonl(AEGIS_ROOTS):
         if o["root_id"] in want:
@@ -153,7 +173,16 @@ def aegis_meta():
 
 @functools.lru_cache(maxsize=None)
 def pairs():
-    """root_id -> {language -> {translated, back_translated}}"""
+    """root_id -> {language -> {translated, back}}.
+
+    With the upstream pair file present the values are the prompt strings.
+    With only the text-free manifest they are None, which is enough for every
+    analysis that joins on (root_id, language) and makes the rest fail loudly.
+    """
+    if not os.path.exists(PAIRS) and ROOT_META and os.path.exists(ROOT_META):
+        return {o["root_id"]: {l: {"translated": None, "back": None}
+                               for l in o.get("languages", [])}
+                for o in _jsonl(ROOT_META)}
     out = {}
     for r in json.load(open(PAIRS, encoding="utf-8")):
         out[r["root_id"]] = {

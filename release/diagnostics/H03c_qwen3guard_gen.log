@@ -1,0 +1,6 @@
+qwen3guard_gen: 6000 calls over 5 cells
+served-model check passed for qwen3guard_gen
+  [  133s] 2000 rows
+  [  265s] 4000 rows
+  [  396s] 6000 rows
+qwen3guard_gen: wrote 6000 rows in 396s

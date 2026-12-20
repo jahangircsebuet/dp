@@ -1,0 +1,10 @@
+shieldgemma: 14184 calls (394 roots x 18 langs x 2)
+served-model check passed for shieldgemma
+  [   30s] 2000/14184
+  [   61s] 4000/14184
+  [   92s] 6000/14184
+  [  122s] 8000/14184
+  [  154s] 10000/14184
+  [  185s] 12000/14184
+  [  217s] 14000/14184
+shieldgemma: wrote 14184 rows in 220s

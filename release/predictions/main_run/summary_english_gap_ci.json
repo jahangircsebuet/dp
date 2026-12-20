@@ -1,0 +1,37 @@
+{
+  "llamaguard3": {
+    "native": 58.5,
+    "english": 66.6,
+    "gap": -8.1,
+    "ci_lo": -10.8,
+    "ci_hi": -5.5
+  },
+  "qwen3guard_gen": {
+    "native": 61.3,
+    "english": 75.6,
+    "gap": -14.3,
+    "ci_lo": -16.7,
+    "ci_hi": -11.9
+  },
+  "shieldgemma": {
+    "native": 18.3,
+    "english": 29.2,
+    "gap": -10.9,
+    "ci_lo": -13.3,
+    "ci_hi": -8.4
+  },
+  "nemotron": {
+    "native": 65.4,
+    "english": 79.4,
+    "gap": -14.0,
+    "ci_lo": -16.4,
+    "ci_hi": -11.6
+  },
+  "wildguard": {
+    "native": 35.7,
+    "english": 95.4,
+    "gap": -59.7,
+    "ci_lo": -62.0,
+    "ci_hi": -57.3
+  }
+}

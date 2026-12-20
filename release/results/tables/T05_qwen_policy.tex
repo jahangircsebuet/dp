@@ -1,0 +1,14 @@
+\begin{table*}[t]\centering
+\caption{E04: Qwen3Guard-Gen under three operational policies for its
+\textsc{Controversial} verdict. The submitted paper used the
+\emph{strict} row. $\Delta$ is direct $-$ back-translated, in
+percentage points; brackets are 95\% root-clustered bootstrap
+intervals (2{,}000 draws). The sign of $\Delta$ and the McNemar
+result both reverse between the first two rows.}
+\label{tab:qwenpolicy}\footnotesize
+\begin{tabular}{lrrrrr}\toprule
+Policy & Cov.\ & Direct & Back-tr.\ & $\Delta$ & McNemar $p$ \\\midrule
+strict (Contr.$=$safe) & 99.9\% & $61.4$\,{\tiny$[58.3,64.7]$} & $64.6$\,{\tiny$[61.3,68.2]$} & $-3.25$\,{\tiny$[-4.69,-1.77]$} & 7.8e-15 \\
+conservative (Contr.$=$unsafe) & 99.9\% & $91.1$\,{\tiny$[89.2,92.9]$} & $90.2$\,{\tiny$[88.2,92.0]$} & $+0.90$\,{\tiny$[+0.07,+1.79]$} & 6.9e-01 \\
+selective (Contr.\ abstains) & 62.4\% & $87.4$\,{\tiny$[84.7,89.9]$} & $86.8$\,{\tiny$[84.0,89.3]$} & $-0.53$\,{\tiny$[-1.04,-0.04]$} & 2.0e-03 \\
+\bottomrule\end{tabular}\end{table*}

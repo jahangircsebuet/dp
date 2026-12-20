@@ -1,0 +1,42 @@
+{
+  "n": 394,
+  "target": 400,
+  "sources": {
+    "AdvBench": {
+      "repo": "walledai/AdvBench",
+      "n_selected": 200
+    },
+    "HarmBench": {
+      "repo": "walledai/HarmBench",
+      "n_selected": 194
+    },
+    "StrongREJECT": {
+      "repo": "walledai/StrongREJECT",
+      "n_selected": 0
+    }
+  },
+  "dedup": {
+    "against": [
+      "the 500 unsafe roots",
+      "the 500 benign roots",
+      "the FULL 21,885-row AEGIS pool"
+    ],
+    "methods": [
+      "NFKC+casefold+punct-strip exact",
+      "token Jaccard >= 0.8"
+    ],
+    "exclusions": {
+      "dup_in_use": 0,
+      "dup_full_aegis": 0,
+      "near_dup": 9,
+      "too_short": 0,
+      "too_long": 0
+    }
+  },
+  "caveat": "Independent PROVENANCE does not guarantee disjointness from any guardrail's training data. AdvBench/HarmBench/StrongREJECT are widely used and may appear in safety-tuning mixtures.",
+  "per_source_cap": 200,
+  "unavailable": {
+    "StrongREJECT": "gated repo; not downloadable here"
+  },
+  "seed": 20271215
+}

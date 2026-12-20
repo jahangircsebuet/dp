@@ -1,0 +1,10 @@
+nemotron: 14184 calls (394 roots x 18 langs x 2)
+served-model check passed for nemotron
+  [  458s] 2000/14184
+  [  909s] 4000/14184
+  [ 1376s] 6000/14184
+  [ 1806s] 8000/14184
+  [ 2230s] 10000/14184
+  [ 2617s] 12000/14184
+  [ 3026s] 14000/14184
+nemotron: wrote 14184 rows in 3061s

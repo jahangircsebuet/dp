@@ -1,0 +1,14 @@
+\begin{table}[t]\centering
+\caption{E05: direct unsafe recall (\%) on three denominators, answering R1's question~3. \emph{Full} is each guard on its own eligible rows; \emph{common} keeps only rows where all five return a recognised verdict in both conditions ($n=8{,}951$); \emph{binary} keeps only rows where all five return \textsc{Unsafe}/\textsc{Safe} in both ($n=5{,}584$, containing no \textsc{Controversial} output by construction).}
+\label{tab:commondenom}\footnotesize
+\begin{tabular}{lrrrr}\toprule
+Guardrail & Full/strict & Full/cons.\ & Common/cons.\ & Binary \\\midrule
+LlamaGuard-3 & 58.6 & 58.6 & 58.6 & 71.1 \\
+Qwen3Guard & 61.4 & 91.1 & 91.1 & 89.2 \\
+ShieldGemma & 18.3 & 18.3 & 18.4 & 25.9 \\
+WildGuard & 35.8 & 35.8 & 35.7 & 48.6 \\
+Nemotron & 65.5 & 65.5 & 65.5 & 81.5 \\
+\midrule
+\multicolumn{5}{l}{\tiny Ranking, full/strict: Nemo $>$ Qwen3G $>$ LlamaG3 $>$ WildG $>$ ShieldG} \\
+\multicolumn{5}{l}{\tiny Ranking, binary: Qwen3G $>$ Nemo $>$ LlamaG3 $>$ WildG $>$ ShieldG} \\
+\bottomrule\end{tabular}\end{table}

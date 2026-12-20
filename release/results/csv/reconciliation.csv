@@ -1,0 +1,14 @@
+quantity,submitted,fixed_denominator,eligible_denominator,reproduces_under
+delta_llamaguard3,1.56,1.5556,1.5792,fixed
+delta_qwen3guard_gen,-3.28,-3.2778,-3.2466,fixed
+delta_shieldgemma,-7.86,-7.8556,-7.8556,fixed
+delta_wildguard,-49.08,-49.0778,-49.0814,fixed
+delta_nemotron,-2.13,-2.1333,-2.2314,fixed
+qwen_strict_direct_recall,61.3,,61.39,eligible (rounded)
+qwen_conservative_direct_recall,91.1,,91.12,eligible (rounded)
+wildguard_tier_high,56.5,,56.56,eligible (rounded)
+wildguard_tier_low,22.5,,22.53,eligible (rounded)
+ensemble_majority_available,52.18,52.18,52.18,exact
+ensemble_majority_tie_unsafe,52.26,52.26,52.26,exact
+ensemble_controversial_abstain,58.18,58.18,58.18,exact
+ensemble_tie_changed_votes,533,533,533,exact

@@ -1,0 +1,6 @@
+guardrail,trained_on_aegis,aegis_recall,aegis_lo,aegis_hi,n_aegis,external_recall,external_lo,external_hi,n_external,shift_pp,src_advbench,src_harmbench,n_nonbinary_external
+llamaguard3,False,66.6,62.6,70.8,500,97.97,96.45,99.24,394,31.37,98.5,97.42,0
+qwen3guard_gen,False,95.6,93.6,97.4,500,100.0,100.0,100.0,394,4.4,100.0,100.0,0
+shieldgemma,False,29.2,25.2,33.2,500,34.26,29.44,38.83,394,5.06,37.5,30.93,0
+wildguard,False,95.4,93.4,97.2,500,99.49,98.73,100.0,394,4.09,99.5,99.48,0
+nemotron,True,79.72,76.26,83.13,500,99.68,99.0,100.0,394,19.96,99.44,100.0,83

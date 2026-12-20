@@ -1,0 +1,6 @@
+model,high_direct,high_direct_lo,high_direct_hi,low_direct,low_direct_lo,low_direct_hi,high_trans,low_trans,high_delta,low_delta,tier_gap_direct_pp,n_high_rows,n_low_rows
+llamaguard3,59.29,55.77,63.0,58.1,54.56,61.55,57.66,56.51,1.63,1.55,1.18,3500,5500
+qwen3guard_gen,92.46,90.46,94.31,90.26,88.41,92.0,90.11,90.24,2.34,-0.02,2.2,3500,5500
+shieldgemma,21.77,18.6,24.83,16.16,13.71,18.55,26.2,26.2,-4.43,-10.04,5.61,3500,5500
+wildguard,56.56,53.49,59.7,22.53,20.49,24.52,85.69,84.22,-29.15,-61.8,34.03,3500,5500
+nemotron,69.51,66.37,72.83,62.96,59.94,65.85,68.01,67.46,1.43,-4.57,6.54,3500,5500

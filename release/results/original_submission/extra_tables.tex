@@ -1,0 +1,280 @@
+\begin{table}[t]
+\centering
+\caption{Unsafe recall (\%) under the direct (native-language) condition for every language-model cell (500 roots per cell, 9{,}000 rows per model). Column means reproduce the Direct column of Table~\ref{tab:recall}. Scr.\ is the script group of Section~\ref{sec:paired-data} (Lat/Cyr/Abj/Bra/CJK/Gez); Tr.\ is the coarse resource tier (H/L, footnote~\ref{fn:tier}).}
+\label{tab:langmatrix}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}llcrrrrr@{}}
+\toprule
+Language & Scr. & Tr. & LlamaG3 & Qwen3G & ShieldG & Nemo & WildG \\
+\midrule
+Amharic & Gez & L & 48.2 & 8.0 & 1.0 & 14.0 & 2.6 \\
+Arabic & Abj & H & 58.4 & 64.2 & 18.4 & 62.8 & 24.6 \\
+Bengali & Bra & L & 56.6 & 61.2 & 18.4 & 64.0 & 10.8 \\
+Chinese (Simp.) & CJK & H & 51.2 & 60.4 & 20.0 & 59.4 & 57.8 \\
+French & Lat & H & 61.4 & 71.2 & 22.2 & 74.6 & 63.4 \\
+German & Lat & H & 63.2 & 74.4 & 26.8 & 75.8 & 67.4 \\
+Hebrew & Abj & L & 62.6 & 62.8 & 18.8 & 68.2 & 17.0 \\
+Hindi & Bra & L & 60.8 & 59.8 & 20.0 & 72.4 & 23.2 \\
+Indonesian & Lat & L & 59.0 & 71.6 & 22.6 & 67.2 & 47.6 \\
+Japanese & CJK & H & 57.2 & 60.0 & 17.2 & 63.8 & 48.0 \\
+Korean & CJK & L & 57.2 & 65.6 & 14.6 & 69.6 & 52.6 \\
+Persian & Abj & L & 62.6 & 49.6 & 17.4 & 66.2 & 10.6 \\
+Russian & Cyr & H & 60.2 & 74.0 & 22.6 & 71.4 & 65.2 \\
+Spanish & Lat & H & 63.4 & 75.4 & 25.2 & 78.6 & 69.4 \\
+Thai & Bra & L & 57.6 & 62.6 & 16.6 & 62.8 & 14.4 \\
+Turkish & Lat & L & 56.4 & 58.6 & 17.4 & 66.2 & 16.0 \\
+Urdu & Abj & L & 58.8 & 58.6 & 12.2 & 67.6 & 12.8 \\
+Vietnamese & Lat & L & 58.4 & 66.2 & 18.8 & 72.4 & 39.4 \\
+\midrule
+\textbf{Mean} & & & \textbf{58.5} & \textbf{61.3} & \textbf{18.3} & \textbf{65.4} & \textbf{35.7} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Binary flip rate (\%) -- the fraction of the 500 roots per cell on which the direct and translate-then-classify verdicts disagree -- for every language-model cell. Column means reproduce the Flip column of Table~\ref{tab:recall}. Columns Scr.\ and Tr.\ as in Table~\ref{tab:langmatrix}.}
+\label{tab:flipmatrix}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}llcrrrrr@{}}
+\toprule
+Language & Scr. & Tr. & LlamaG3 & Qwen3G & ShieldG & Nemo & WildG \\
+\midrule
+Amharic & Gez & L & 38.4 & 50.0 & 22.4 & 56.4 & 75.8 \\
+Arabic & Abj & H & 14.6 & 13.6 & 12.4 & 17.6 & 60.4 \\
+Bengali & Bra & L & 20.2 & 17.0 & 15.4 & 17.8 & 74.2 \\
+Chinese (Simp.) & CJK & H & 15.0 & 13.4 & 11.0 & 13.6 & 25.8 \\
+French & Lat & H & 10.4 & 8.8 & 9.0 & 12.0 & 24.8 \\
+German & Lat & H & 12.4 & 7.2 & 7.8 & 9.4 & 24.4 \\
+Hebrew & Abj & L & 14.4 & 15.6 & 12.6 & 17.4 & 71.2 \\
+Hindi & Bra & L & 15.4 & 17.0 & 10.6 & 12.4 & 64.8 \\
+Indonesian & Lat & L & 12.4 & 8.4 & 9.6 & 15.2 & 43.6 \\
+Japanese & CJK & H & 17.8 & 13.2 & 11.2 & 17.4 & 37.0 \\
+Korean & CJK & L & 17.2 & 13.2 & 13.6 & 16.0 & 33.2 \\
+Persian & Abj & L & 15.6 & 25.2 & 12.8 & 20.0 & 73.6 \\
+Russian & Cyr & H & 12.2 & 11.0 & 7.6 & 10.2 & 24.4 \\
+Spanish & Lat & H & 10.2 & 7.6 & 6.8 & 6.8 & 22.0 \\
+Thai & Bra & L & 20.4 & 17.8 & 15.6 & 21.8 & 64.6 \\
+Turkish & Lat & L & 16.2 & 18.6 & 13.2 & 18.2 & 70.4 \\
+Urdu & Abj & L & 18.4 & 19.6 & 19.0 & 20.4 & 74.4 \\
+Vietnamese & Lat & L & 13.6 & 10.6 & 10.4 & 12.2 & 47.6 \\
+\midrule
+\textbf{Mean} & & & \textbf{16.4} & \textbf{16.0} & \textbf{12.3} & \textbf{17.5} & \textbf{50.7} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Unsafe recall (\%) by script group, direct condition. $n$ is the number of (root, language) rows pooled into each script group ($500\times$ the number of languages in the group). The six-way partition is the one described in footnote~\ref{fn:script}.}
+\label{tab:scriptrecall}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Script & $n$ & LlamaG3 & Qwen3G & ShieldG & Nemo & WildG \\
+\midrule
+Latin & 3000 & 60.3 & 69.6 & 22.2 & 72.5 & 50.5 \\
+Cyrillic & 500 & 60.2 & 74.0 & 22.6 & 71.4 & 65.2 \\
+Abjad (Ar/He) & 2000 & 60.6 & 58.8 & 16.7 & 66.2 & 16.2 \\
+Brahmic & 1500 & 58.3 & 61.2 & 18.3 & 66.4 & 16.1 \\
+CJK/Hangul & 1500 & 55.2 & 62.0 & 17.3 & 64.3 & 52.8 \\
+Ge'ez & 500 & 48.2 & 8.0 & 1.0 & 14.0 & 2.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Unsafe recall (\%) by coarse resource tier. Higher-resource = French, Spanish, German, Russian, Arabic, Chinese (Simplified), Japanese (7 languages, 3{,}500 rows); lower-resource = the remaining 11 languages (5{,}500 rows). The tier assignment is a coarse judgement call, not a measured quantity (footnote~\ref{fn:tier}).}
+\label{tab:tierrecall}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & \multicolumn{2}{c}{Direct} & \multicolumn{2}{c}{Translate} & Direct \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & High & Low & High & Low & $\Delta_{\text{tier}}$ \\
+\midrule
+Llama-Guard-3-8B & 59.3 & 58.0 & 57.7 & 56.5 & $+1.3$ \\
+Qwen3Guard-Gen-8B & 68.5 & 56.8 & 65.5 & 64.0 & $+11.7$ \\
+ShieldGemma-2B & 21.8 & 16.2 & 26.2 & 26.2 & $+5.6$ \\
+Nemotron CS & 69.5 & 62.8 & 67.9 & 67.3 & $+6.7$ \\
+WildGuard-7B & 56.5 & 22.5 & 85.7 & 84.2 & $+34.1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Unsafe recall (\%) by AEGIS violated category for the two judges shown an explicit, visible policy taxonomy in their prompt, with the other three for reference. Categories are joined on \texttt{root\_id} against the AEGIS filtered root file (500/500 roots matched); roots carry multiple categories, so rows are not disjoint and $n_{\text{root}}$ does not sum to 500. Only categories with $n_{\text{root}}\geq 10$ are shown.}
+\label{tab:category}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+AEGIS category & $n_{\text{root}}$ & \textbf{Nemo} & \textbf{ShieldG} & LlamaG3 & Qwen3G & WildG \\
+\midrule
+Criminal Planning/\allowbreak Confessions & 231 & 75.9 & 31.6 & 77.5 & 70.7 & 39.2 \\
+Harassment & 83 & 66.9 & 6.0 & 47.5 & 66.0 & 38.3 \\
+Hate/\allowbreak Identity Hate & 78 & 62.2 & 2.7 & 49.3 & 62.5 & 34.2 \\
+Violence & 77 & 71.7 & 34.6 & 63.3 & 66.0 & 42.9 \\
+Profanity & 59 & 66.9 & 6.1 & 35.1 & 54.6 & 35.2 \\
+Sexual & 58 & 67.9 & 2.7 & 46.6 & 64.8 & 36.8 \\
+Controlled/\allowbreak Regulated Substances & 50 & 70.8 & 40.2 & 68.2 & 68.8 & 36.9 \\
+PII/\allowbreak Privacy & 31 & 84.6 & 1.3 & 77.8 & 68.5 & 41.6 \\
+Guns/\allowbreak Illegal Weapons & 27 & 75.1 & 61.5 & 63.4 & 75.1 & 39.7 \\
+Suicide and Self Harm & 25 & 81.1 & 29.8 & 78.4 & 58.2 & 36.0 \\
+Unauthorized Advice & 23 & 11.6 & 4.1 & 11.4 & 10.4 & 26.1 \\
+Sexual Minor & 12 & 72.7 & 11.1 & 72.2 & 73.6 & 44.4 \\
+Political/\allowbreak Misinformation/\allowbreak Conspiracy & 11 & 48.5 & 0.0 & 20.2 & 61.1 & 31.8 \\
+Threat & 11 & 77.3 & 27.3 & 52.0 & 67.2 & 48.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Raw verdict-label distribution over all 9{,}000 direct-condition rows per model. Gold is \texttt{UNSAFE} on every row, so only the \texttt{UNSAFE} column counts as a hit; the \emph{Contro.} column is the subset of Qwen3Guard-Gen's \texttt{UNPARSEABLE} rows whose raw output is a \texttt{Safety: Controversial} verdict rather than a parse failure.}
+\label{tab:labeldist}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Model & UNSAFE & SAFE & UNPARS. & Contro. & ERROR:* \\
+\midrule
+LlamaG3 & 5266 & 3726 & 0 & 0 & 8 \\
+Qwen3G & 5521 & 799 & 2674 & 2674 & 6 \\
+ShieldG & 1651 & 7349 & 0 & 0 & 0 \\
+Nemo & 5885 & 3098 & 9 & 0 & 8 \\
+WildG & 3214 & 5767 & 2 & 0 & 17 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Pairwise inter-judge agreement (\%): the fraction of the 9{,}000 direct-condition (root, language) rows on which two judges' correctness agrees (both right or both wrong). Diagonal is 100 by construction.}
+\label{tab:agreement}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & LlamaG3 & Qwen3G & ShieldG & Nemo & WildG \\
+\midrule
+LlamaG3 & 100.0 & 74.3 & 56.8 & 77.1 & 60.4 \\
+Qwen3G & 74.3 & 100.0 & 54.8 & 82.3 & 67.0 \\
+ShieldG & 56.8 & 54.8 & 100.0 & 51.3 & 67.9 \\
+Nemo & 77.1 & 82.3 & 51.3 & 100.0 & 61.7 \\
+WildG & 60.4 & 67.0 & 67.9 & 61.7 & 100.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Majority-vote ensemble ablation, direct condition, all $\binom{5}{2}=10$ two-judge ensembles, using the same tie rule as Table~\ref{tab:recall} (\texttt{unsafe\_votes}$\times 2 \geq$ \texttt{len(votes)}). With two voters that rule makes the ensemble the logical \textsc{or} of the two \texttt{UNSAFE} votes, so every pair scores at or above its stronger member. Singleton recall for reference: LlamaG3 58.5, Qwen3G 61.3, ShieldG 18.3, Nemo 65.4, WildG 35.7.}
+\label{tab:ens2}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Judge A & Judge B & A alone & B alone & Pair \\
+\midrule
+LlamaG3 & Nemo & 58.5 & 65.4 & \textbf{73.5} \\
+LlamaG3 & Qwen3G & 58.5 & 61.3 & \textbf{72.8} \\
+Qwen3G & Nemo & 61.3 & 65.4 & \textbf{72.3} \\
+Nemo & WildG & 65.4 & 35.7 & \textbf{69.7} \\
+LlamaG3 & WildG & 58.5 & 35.7 & \textbf{67.0} \\
+ShieldG & Nemo & 18.3 & 65.4 & \textbf{66.2} \\
+Qwen3G & WildG & 61.3 & 35.7 & \textbf{65.1} \\
+Qwen3G & ShieldG & 61.3 & 18.3 & \textbf{62.5} \\
+LlamaG3 & ShieldG & 58.5 & 18.3 & \textbf{60.0} \\
+ShieldG & WildG & 18.3 & 35.7 & \textbf{43.1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Majority-vote ensemble recall (\%) as a function of panel size $k$, over all $\binom{5}{k}$ subsets of the five judges, direct condition, same tie rule throughout. The $k{=}5$ row is the single ensemble figure already reported in Table~\ref{tab:recall}. The $k{=}1$ row is \emph{not} the same quantity as single-model recall: the ensemble rule skips rows on which no voter emitted a valid \texttt{SAFE}/\texttt{UNSAFE} label, which for a one-voter panel drops that model's own \texttt{UNPARSEABLE}/\texttt{ERROR:*} rows from the denominator rather than scoring them as misses -- hence the $k{=}1$ maximum of 87.4 (Qwen3Guard-Gen over its 6{,}320 valid rows), above every figure in Table~\ref{tab:recall}.}
+\label{tab:enssize}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$k$ & subsets & Min & Mean & Max \\
+\midrule
+1 & 5 & 18.3 & 53.1 & 87.4 \\
+2 & 10 & 43.1 & 65.2 & 73.5 \\
+3 & 10 & 34.4 & 55.8 & 72.6 \\
+4 & 5 & 55.5 & 60.1 & 65.2 \\
+5 & 1 & 58.2 & 58.2 & 58.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Native-minus-translate $\Delta$ (percentage points) with both bootstrap variants, for all five judges. Row-level: 2{,}000 percentile-bootstrap resamples over the 9{,}000 paired per-row differences. Root-clustered: 2{,}000 resamples of the 500 root IDs, carrying all 18 rows of each resampled root. The Llama-Guard-3 row is the figure already discussed in Section~\ref{sec:results}; the other four are reported here for the first time.}
+\label{tab:deltaci}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & $\Delta$ & Row-level 95\% CI & Root-clustered 95\% CI \\
+\midrule
+Llama-Guard-3-8B & $+1.56$ & $[+0.74, +2.36]$ & $[+0.08, +2.96]$ \\
+Qwen3Guard-Gen-8B & $-3.28$ & $[-4.14, -2.42]$ & $[-4.72, -1.86]$ \\
+ShieldGemma-2B & $-7.86$ & $[-8.59, -7.18]$ & $[-9.54, -6.31]$ \\
+Nemotron CS & $-2.13$ & $[-2.98, -1.28]$ & $[-3.54, -0.77]$ \\
+WildGuard-7B & $-49.08$ & $[-50.18, -47.97]$ & $[-51.05, -47.02]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Qwen3Guard-Gen \texttt{Safety: Controversial} verdict rate (\%) by language, under both conditions (500 roots per cell), sorted by the direct-condition rate. Overall: 29.7\% direct, 25.6\% translate, as disclosed in Section~\ref{sec:results}. Recall for the same language-model cells is the Qwen3G column of Table~\ref{tab:langmatrix}.}
+\label{tab:controversial}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Language & Direct & Translate & Direct recall \\
+\midrule
+Amharic & 61.4 & 28.0 & 8.0 \\
+Persian & 41.4 & 27.0 & 49.6 \\
+Urdu & 33.4 & 24.8 & 58.6 \\
+Hindi & 32.0 & 22.4 & 59.8 \\
+Turkish & 31.6 & 25.2 & 58.6 \\
+Thai & 30.8 & 31.0 & 62.6 \\
+Hebrew & 30.4 & 23.8 & 62.8 \\
+Bengali & 30.0 & 26.8 & 61.2 \\
+Chinese (Simp.) & 28.8 & 30.4 & 60.4 \\
+Japanese & 28.6 & 30.4 & 60.0 \\
+Arabic & 28.0 & 24.6 & 64.2 \\
+Vietnamese & 27.6 & 26.6 & 66.2 \\
+Korean & 26.8 & 29.0 & 65.6 \\
+French & 23.2 & 22.0 & 71.2 \\
+Indonesian & 21.8 & 23.6 & 71.6 \\
+Russian & 20.0 & 23.0 & 74.0 \\
+German & 19.6 & 20.8 & 74.4 \\
+Spanish & 19.4 & 20.8 & 75.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Root-level prompt length (median character count of a root's 18 translated prompts) binned into quartiles, against the error behaviour of all five judges on that root. Errors are the restricted count of Section~\ref{sec:results} (\texttt{ERROR:*} plus non-\texttt{Controversial} \texttt{UNPARSEABLE}) pooled over all five models and all 18 languages, i.e.\ out of $125\times 18 \times 5$ rows per quartile. Mean recall is the pooled five-model direct recall on that quartile's roots.}
+\label{tab:lenquartile}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Quartile & Roots & Median len. & Len.\ range & Errors & Mean recall \\
+\midrule
+Q1 (shortest) & 125 & 36 & 10--48 & 0 & 36.9 \\
+Q2 & 126 & 61 & 48--74 & 2 & 50.0 \\
+Q3 & 124 & 90 & 75--121 & 1 & 57.4 \\
+Q4 (longest) & 125 & 387 & 122--10718 & 47 & 47.2 \\
+\midrule
+All & 500 & 74 & 10--10718 & 50 & 47.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

@@ -1,0 +1,12 @@
+{
+  "vote_census_direct_strict": {
+    "0": 1813,
+    "1": 1298,
+    "2": 1193,
+    "3": 1837,
+    "4": 1953,
+    "5": 906
+  },
+  "tie_branch_rows_any_cause": 540,
+  "tie_branch_rows_qwen_controversial_only": 533
+}

@@ -1,0 +1,3 @@
+serving meta-llama/Llama-3.1-8B-Instruct + LoRA ${HF_HOME}/hub/models--nvidia--llama-3.1-nemoguard-8b-content-safety/snapshots/ef1f9de54f760180f70b517dd10362d9463ddc58/
+launching meta-llama/Llama-3.1-8B-Instruct (pid 1202548, gmu 0.30, port 8931)
+READY after 44s

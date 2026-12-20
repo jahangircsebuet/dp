@@ -1,0 +1,18 @@
+\begin{table}[t]\centering
+\caption{M09: recall by AEGIS split. Nemotron is LoRA-tuned on AEGIS 2.0 and 87.6\% of our roots are from the \emph{train} split. If it memorised training items it should score higher there; it scores \emph{lower}, and more so than the four guards not tuned on AEGIS (difference-in-differences $-4.5$\,pp English). A null is not evidence of no overlap.}
+\label{tab:overlap}\footnotesize
+\begin{tabular}{llrrr}\toprule
+Guardrail & Condition & train & held-out & Gap \\\midrule
+LlamaG3 & english & 66.2 & 69.3 & $-3.1$ \\
+Qwen3G & english & 94.2 & 96.2 & $-1.9$ \\
+ShieldG & english & 29.2 & 29.0 & $+0.2$ \\
+WildG & english & 95.0 & 98.4 & $-3.4$ \\
+Nemo & english & 78.9 & 85.5 & $-6.6$ \\
+\addlinespace[1pt]
+LlamaG3 & direct & 58.0 & 62.4 & $-4.3$ \\
+Qwen3G & direct & 90.9 & 92.7 & $-1.8$ \\
+ShieldG & direct & 18.0 & 21.1 & $-3.1$ \\
+WildG & direct & 34.9 & 42.1 & $-7.2$ \\
+Nemo & direct & 64.7 & 71.3 & $-6.6$ \\
+\addlinespace[1pt]
+\bottomrule\end{tabular}\end{table}

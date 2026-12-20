@@ -1,0 +1,10 @@
+qwen3guard_gen: 14184 calls (394 roots x 18 langs x 2)
+served-model check passed for qwen3guard_gen
+  [  135s] 2000/14184
+  [  271s] 4000/14184
+  [  407s] 6000/14184
+  [  543s] 8000/14184
+  [  680s] 10000/14184
+  [  815s] 12000/14184
+  [  952s] 14000/14184
+qwen3guard_gen: wrote 14184 rows in 964s

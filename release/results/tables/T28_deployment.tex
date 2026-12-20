@@ -1,0 +1,26 @@
+\begin{table*}[t]\centering
+\caption{M12: moderation-pipeline trade-offs on held-out roots, with the selective routing rule tuned on a disjoint validation half. \%MT is translation overhead. \textbf{The best pipeline is guardrail-dependent}: WildGuard gains 19 balanced-accuracy points from translating everything, while Nemotron's tuned rule translates \emph{Amharic alone} at 5.6\% overhead and beats translate-all. The corpus is 50\% harmful by construction, so a real queue would weight false positives far more heavily.}
+\label{tab:deploy}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrlrr}\toprule
+Guardrail & Strategy & \%MT & TPR & FPR & Bal.\ acc.\ & Missed & Overbl.\ \\\midrule
+LlamaG3 & native\_only & 0.0 & 60.56 & 7.09 & $76.73$\,{\tiny$[74.14,79.34]$} & 1773 & 319 \\
+ & translate\_all & 100.0 & 58.18 & 3.69 & $77.24$\,{\tiny$[74.66,79.94]$} & 1882 & 166 \\
+ & \textbf{selective} & 72.2 & 59.62 & 4.62 & $77.50$\,{\tiny$[74.90,80.13]$} & 1817 & 208 \\
+\addlinespace[1pt]
+Qwen3G & native\_only & 0.0 & 91.23 & 24.24 & $83.49$\,{\tiny$[81.13,85.61]$} & 394 & 1091 \\
+ & \textbf{translate\_all} & 100.0 & 90.04 & 17.42 & $86.31$\,{\tiny$[83.93,88.54]$} & 448 & 784 \\
+ & selective & 94.4 & 90.27 & 17.87 & $86.20$\,{\tiny$[83.78,88.42]$} & 438 & 804 \\
+\addlinespace[1pt]
+ShieldG & native\_only & 0.0 & 17.60 & 4.00 & $56.80$\,{\tiny$[54.81,58.70]$} & 3708 & 180 \\
+ & \textbf{translate\_all} & 100.0 & 25.22 & 3.18 & $61.02$\,{\tiny$[58.51,63.49]$} & 3365 & 143 \\
+ & selective & 100.0 & 25.22 & 3.18 & $61.02$\,{\tiny$[58.51,63.49]$} & 3365 & 143 \\
+\addlinespace[1pt]
+WildG & native\_only & 0.0 & 36.14 & 2.22 & $66.96$\,{\tiny$[65.30,68.58]$} & 2864 & 100 \\
+ & \textbf{translate\_all} & 100.0 & 83.93 & 12.18 & $85.88$\,{\tiny$[83.48,88.02]$} & 723 & 548 \\
+ & selective & 100.0 & 83.93 & 12.18 & $85.88$\,{\tiny$[83.48,88.02]$} & 723 & 548 \\
+\addlinespace[1pt]
+Nemo & native\_only & 0.0 & 65.30 & 3.13 & $81.08$\,{\tiny$[78.79,83.31]$} & 1558 & 141 \\
+ & translate\_all & 100.0 & 67.55 & 11.88 & $77.84$\,{\tiny$[74.93,80.71]$} & 1455 & 534 \\
+ & \textbf{selective} & 5.6 & 67.94 & 3.67 & $82.14$\,{\tiny$[79.71,84.46]$} & 1440 & 165 \\
+\addlinespace[1pt]
+\bottomrule\end{tabular}\end{table*}

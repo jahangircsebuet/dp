@@ -1,0 +1,6 @@
+shieldgemma: 6000 calls over 5 cells
+served-model check passed for shieldgemma
+  [   44s] 2000 rows
+  [   75s] 4000 rows
+  [  106s] 6000 rows
+shieldgemma: wrote 6000 rows in 106s

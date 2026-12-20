@@ -1,0 +1,11 @@
+\begin{table*}[t]\centering
+\caption{M13: the submitted pipeline's \texttt{bootstrap\_ci()} resamples individual rows, treating a root's 18 correlated language variants as independent. Root-clustered intervals are on average $3.0\times$ wider. Any significance claim resting on a row-level interval needs rechecking.}
+\label{tab:cimethod}\footnotesize
+\begin{tabular}{lrllr}\toprule
+Guardrail & Point & Row-level 95\% CI & Root-clustered 95\% CI & Width ratio \\\midrule
+LlamaGuard-3 & 58.56 & $[57.60,59.59]$ & $[55.11,62.04]$ & 3.48$\times$ \\
+Qwen3Guard & 61.39 & $[60.40,62.41]$ & $[58.27,64.72]$ & 3.21$\times$ \\
+ShieldGemma & 18.34 & $[17.56,19.16]$ & $[15.69,21.00]$ & 3.32$\times$ \\
+WildGuard & 35.79 & $[34.77,36.78]$ & $[33.59,38.01]$ & 2.21$\times$ \\
+Nemotron & 65.51 & $[64.52,66.47]$ & $[62.57,68.44]$ & 3.01$\times$ \\
+\bottomrule\end{tabular}\end{table*}

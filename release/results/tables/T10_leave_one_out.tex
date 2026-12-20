@@ -1,0 +1,12 @@
+\begin{table}[t]\centering
+\caption{E07: leave-one-guardrail-out. \emph{Spread} is the range of $\Delta$ across the retained guards (the evidence that guardrail choice matters); \emph{mean $|\Delta|$} is the average magnitude of the translation effect itself. Excluding WildGuard shrinks both by roughly a factor of five, so the headline contrast is carried by one model.}
+\label{tab:loo}\footnotesize
+\begin{tabular}{lrrrr}\toprule
+Excluded & $\Delta$ range & Spread & Mean $|\Delta|$ & Signs ($-$/$+$) \\\midrule
+none (all five) & $[-49.1,+1.6]$ & 50.7 & 12.3 & 3/2 \\
+LlamaGuard-3 & $[-49.1,+0.9]$ & 50.0 & 15.0 & 3/1 \\
+Qwen3Guard & $[-49.1,+1.6]$ & 50.7 & 15.2 & 3/1 \\
+ShieldGemma & $[-49.1,+1.6]$ & 50.7 & 13.4 & 2/2 \\
+WildGuard & $[-7.9,+1.6]$ & 9.4 & 3.1 & 2/2 \\
+Nemotron & $[-49.1,+1.6]$ & 50.7 & 14.8 & 2/2 \\
+\bottomrule\end{tabular}\end{table}

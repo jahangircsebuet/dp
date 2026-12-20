@@ -1,0 +1,7 @@
+PolyGuardMix shards: 8
+  loaded data/train-00000-of-00008.parquet: 238797 rows
+  loaded data/train-00001-of-00008.parquet: 238797 rows
+  loaded data/train-00002-of-00008.parquet: 238797 rows
+columns: ['prompt', 'response', 'prompt_harm_label', 'response_refusal_label', 'response_harm_label', 'prompt_safety_categories', 'response_safety_categories', 'metadata']
+prompt='prompt' lang=None label='prompt_harm_label' natural=None
+FAILED: required columns absent; H06 cannot proceed

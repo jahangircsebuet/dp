@@ -1,0 +1,36 @@
+{
+  "disclosure": {
+    "model": "nvidia/llama-3.1-nemoguard-8b-content-safety",
+    "training_dataset": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0",
+    "evidence": "model card 'datasets:' field and Training Datasets section",
+    "size": "~30,000 prompts and responses, LoRA tuning"
+  },
+  "split_membership_unsafe_roots": {
+    "train": 438,
+    "held_out": 62
+  },
+  "difference_in_differences": {
+    "english": {
+      "nemotron_gap": -6.58,
+      "control_gaps": {
+        "llamaguard3": -3.14,
+        "qwen3guard_gen": -1.9,
+        "shieldgemma": 0.19,
+        "wildguard": -3.41
+      },
+      "mean_control_gap": -2.06,
+      "diff_in_diff_pp": -4.52
+    },
+    "direct": {
+      "nemotron_gap": -6.61,
+      "control_gaps": {
+        "llamaguard3": -4.34,
+        "qwen3guard_gen": -1.75,
+        "shieldgemma": -3.1,
+        "wildguard": -7.17
+      },
+      "mean_control_gap": -4.09,
+      "diff_in_diff_pp": -2.52
+    }
+  }
+}

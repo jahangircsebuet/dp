@@ -1,0 +1,11 @@
+\begin{table}[t]\centering
+\caption{E12: context-overflow audit with each guardrail's own tokenizer. Only LlamaGuard-3 has any prompt exceeding its context window, in 8 of 9{,}000 rows, and excluding those rows moves neither its recall nor its $\Delta$ (both $0.00$\,pp). Truncation is therefore not a confound. Nemotron's tokenizer is gated and could not be loaded locally; that row is unresolved.}
+\label{tab:trunc}\footnotesize
+\begin{tabular}{lrrrrr}\toprule
+Guardrail & Ctx & Max tok & Rows over & $\delta$Recall & $\delta\Delta$ \\\midrule
+LlamaGuard-3 & 8{,}192 & 15{,}833 & 8 & $+0.00$ & $+0.00$ \\
+Qwen3Guard & 32{,}768 & 11{,}079 & 0 & $+0.00$ & $+0.00$ \\
+ShieldGemma & 8{,}192 & 6{,}683 & 0 & $+0.00$ & $+0.00$ \\
+WildGuard & 32{,}768 & 14{,}955 & 0 & $+0.00$ & $+0.00$ \\
+Nemotron & \multicolumn{5}{l}{tokenizer gated; not evaluated} \\
+\bottomrule\end{tabular}\end{table}

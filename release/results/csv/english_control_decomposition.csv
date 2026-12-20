@@ -1,0 +1,6 @@
+model,english_recall,english_lo,english_hi,n_english_roots,direct_recall,trans_recall,gap_english_minus_direct,ged_lo,ged_hi,gap_english_minus_trans,get_lo,get_hi,delta_direct_minus_trans,dl_lo,dl_hi
+llamaguard3,66.6,62.6,70.8,500,58.56,56.96,8.07,5.61,10.56,9.64,7.52,11.69,1.58,0.14,3.14
+qwen3guard_gen,95.6,93.6,97.4,500,91.12,90.19,4.51,3.12,5.93,5.41,4.17,6.8,0.9,0.07,1.79
+shieldgemma,29.2,25.2,33.2,500,18.34,26.2,10.86,8.38,13.34,3.0,1.16,4.74,-7.86,-9.61,-6.17
+wildguard,95.4,93.4,97.2,500,35.79,84.79,59.6,57.12,61.98,10.61,8.73,12.43,-49.08,-51.12,-47.09
+nemotron,79.72,76.26,83.13,500,65.51,67.67,14.32,12.09,16.62,12.06,10.03,14.14,-2.23,-3.67,-0.76
